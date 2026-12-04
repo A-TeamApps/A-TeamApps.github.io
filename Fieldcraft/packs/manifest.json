@@ -1,0 +1,754 @@
+{
+ "format": 1,
+ "base": "https://a-teamapps.github.io/Fieldcraft/packs/",
+ "packs": {
+  "g-fire": {
+   "title": "Fire",
+   "v": 1,
+   "file": "g-fire-1.zip",
+   "bytes": 1610479,
+   "sha256": "95ee4fdfe66feca7f447d4b4360fa9d1dfe5a68fe3f436da3f54eb70ce40535b",
+   "files": {
+    "wm_fire_teepee": {
+     "n": "wm_fire_teepee.jpg",
+     "b": 342337,
+     "h": "4d885c93b1f5d89e89b71dab7afc2113f870da68b2d60811516883f7f03e039b"
+    },
+    "wm_fire_logcabin": {
+     "n": "wm_fire_logcabin.png",
+     "b": 23341,
+     "h": "69a76f7955c02308d1794be1e33d295325abd7811ed09b9769c3eac0c2218a84"
+    },
+    "wm_fire_star": {
+     "n": "wm_fire_star.png",
+     "b": 13722,
+     "h": "b8a2bacb638053874d98a207f9e3c4f92f1114108875a2d4296eef7a2c567bbf"
+    },
+    "wm_fire_ferro": {
+     "n": "wm_fire_ferro.jpg",
+     "b": 135132,
+     "h": "bb635d6fca731b55f9fafea79be76c5a1542fe64f365b2c3ae902cb9b432f762"
+    },
+    "wm_fire_reflector": {
+     "n": "wm_fire_reflector.jpg",
+     "b": 26487,
+     "h": "c009dbdff4e06c461a8c398b67a7bcb930f57f941eca3328ca0b48e0a6d62ba4"
+    },
+    "wm_fire_tinder": {
+     "n": "wm_fire_tinder.png",
+     "b": 1066864,
+     "h": "d56a6edcccefaf11af73a706ab100a98dc9ac0f24dc45f721190c2acf1951104"
+    }
+   },
+   "credits": {
+    "wm_fire_teepee": {
+     "by": "Skilled Survivor",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Teepee_Camp_Fire_in_the_Pacific_Northwest.jpg"
+    },
+    "wm_fire_logcabin": {
+     "by": "Jim Thomas",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Log_cabin_fire.png"
+    },
+    "wm_fire_star": {
+     "by": "Jim Thomas",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Star_fire.png"
+    },
+    "wm_fire_ferro": {
+     "by": "tom_bullock",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Ferrocerium.jpg"
+    },
+    "wm_fire_reflector": {
+     "by": "United States Army",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Field-expedient_lean-to_and_fire_reflector.jpg"
+    },
+    "wm_fire_tinder": {
+     "by": "Simplificationalizer",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Poplar_tinder_bundle.png"
+    }
+   }
+  },
+  "g-shelter": {
+   "title": "Shelter",
+   "v": 1,
+   "file": "g-shelter-1.zip",
+   "bytes": 2032494,
+   "sha256": "28b26191bc13730778487bea8fcc940a475f298c416841da0fdaf1cdc1c6db02",
+   "files": {
+    "wm_tarp_camp_at_cherokee_flats_2666141653": {
+     "n": "wm_tarp_camp_at_cherokee_flats_2666141653.jpg",
+     "b": 360357,
+     "h": "546a90e7b6178d3fab011647939a3cf1d21895344495b0876f3bde53e17a2d9a"
+    },
+    "wm_don_t_forget_a_tarp_1a132339_9f55_439b_a": {
+     "n": "wm_don_t_forget_a_tarp_1a132339_9f55_439b_a.jpg",
+     "b": 284610,
+     "h": "e19ef4056e3032ab035113468bab60cfedc980d9cacc5d7965e3bdb483d3c85e"
+    },
+    "wm_shel_poncho": {
+     "n": "wm_shel_poncho.jpg",
+     "b": 18714,
+     "h": "d3a37991dd12c61bc385d6355f26c387c332c8ffd02236cc8d3f06eb88bc1f11"
+    },
+    "wm_tarp_camp_on_ralston_island_3693282054": {
+     "n": "wm_tarp_camp_on_ralston_island_3693282054.jpg",
+     "b": 462574,
+     "h": "798d2913dfc49f9b9e9dff33e1decda2d5ac30f62e92dfc58ca6b62813897c32"
+    },
+    "wm_shel_leanto": {
+     "n": "wm_shel_leanto.jpg",
+     "b": 511799,
+     "h": "fdfaa7f542a914327b739e7b58d3116c55432b8aed172efc8d3ac6bfea9de3e7"
+    },
+    "wm_shel_debris": {
+     "n": "wm_shel_debris.gif",
+     "b": 16394,
+     "h": "f3f062ac4fe0f95716ffde59e9ff261b3a4a57bf89a10aa7154bcc9d11ee63c9"
+    },
+    "wm_shel_quinzee": {
+     "n": "wm_shel_quinzee.jpg",
+     "b": 196071,
+     "h": "35172be444ed3ee4767048e394d4acc0c90a586010ed78ce2ae5e612e271b784"
+    },
+    "wm_shel_snowcave": {
+     "n": "wm_shel_snowcave.jpg",
+     "b": 149254,
+     "h": "6bfaa5c20fea6551ba667239afd71855ca5d1d6800b510cc9842fb498d3e9002"
+    },
+    "wm_shel_treepit": {
+     "n": "wm_shel_treepit.jpg",
+     "b": 28326,
+     "h": "70411e27a3381b06966c5ec10413200653912d4a8e1fee9fdeb7269b965cd2d0"
+    }
+   },
+   "credits": {
+    "wm_tarp_camp_at_cherokee_flats_2666141653": {
+     "by": "Joseph from Cabin On The Road, USA",
+     "lic": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tarp_Camp_at_Cherokee_Flats_(2666141653).jpg"
+    },
+    "wm_don_t_forget_a_tarp_1a132339_9f55_439b_a": {
+     "by": "National Park Service",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Don't_Forget_a_Tarp!_(1a132339-9f55-439b-ac0f-244e244cb12f).jpg"
+    },
+    "wm_shel_poncho": {
+     "by": "United States Army",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Poncho_lean-to.jpg"
+    },
+    "wm_tarp_camp_on_ralston_island_3693282054": {
+     "by": "Joseph from Cabin On The Road, USA",
+     "lic": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tarp_Camp_on_Ralston_Island_(3693282054).jpg"
+    },
+    "wm_shel_leanto": {
+     "by": "Virginia State Parks staff",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Learning_how_to_build_a_lean_to_shelter_(16603057923).jpg"
+    },
+    "wm_shel_debris": {
+     "by": "U.S. Army",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Debris_hut.gif"
+    },
+    "wm_shel_quinzee": {
+     "by": "NPS / Jacob W. Frank, Yellowstone National Park",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Backcountry_camping_quinzee_(27858666389).jpg"
+    },
+    "wm_shel_snowcave": {
+     "by": "Tina Shaw / US Fish and Wildlife Service",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Snow_cave_(5419973795).jpg"
+    },
+    "wm_shel_treepit": {
+     "by": "U.S. Army (FM 21-76)",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tree-pit_snow_shelter.jpg"
+    }
+   }
+  },
+  "g-signal": {
+   "title": "Signalling",
+   "v": 1,
+   "file": "g-signal-1.zip",
+   "bytes": 873311,
+   "sha256": "c8e843992526635d1dfb029df644a80f95d07679c56e81c0b4d20130581bdb3b",
+   "files": {
+    "wm_sig_mirror1": {
+     "n": "wm_sig_mirror1.jpg",
+     "b": 239228,
+     "h": "b4d473c7fc30cf2c5d25d2857296eb01594df24b40a614cd2aae0aa3101894eb"
+    },
+    "wm_sig_mirror2": {
+     "n": "wm_sig_mirror2.jpg",
+     "b": 310423,
+     "h": "1c963e811079d9a2e7023d23e0bdc379c120b21041e4ea4525cec4dd27fa3f97"
+    },
+    "wm_sig_yes": {
+     "n": "wm_sig_yes.jpg",
+     "b": 92545,
+     "h": "5000ec95678f8ffceb52a54549ef487bcf2d5f69170a86231237b0886b49a0cb"
+    },
+    "wm_sig_no": {
+     "n": "wm_sig_no.jpg",
+     "b": 108720,
+     "h": "0ba32bc644bb52e841dff98dcf470fb1f5e62ecfb3c4bf79ea61414ea6398db5"
+    },
+    "wm_sig_chart": {
+     "n": "wm_sig_chart.png",
+     "b": 119954,
+     "h": "be10c23bce8a08080be84b2dd8a394dda5716d61dacde149c38a7fb96e278676"
+    }
+   },
+   "credits": {
+    "wm_sig_mirror1": {
+     "by": "US Air Force, Airman 1st Class Jesse Shipps",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Glass_MIL-M-18371E_Type_II_Signal_Mirror_3x5.jpg"
+    },
+    "wm_sig_mirror2": {
+     "by": "US Marine Corps, Cpl. Michael L. Haas",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Signal_mirror_2x3_plastic_USMC.jpg"
+    },
+    "wm_sig_yes": {
+     "by": "Nicola V\u00e4h\u00e4talo",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Ground_to_air_signaling_-_yes.jpg"
+    },
+    "wm_sig_no": {
+     "by": "Nicola V\u00e4h\u00e4talo",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Ground_to_air_signaling_-_no.jpg"
+    },
+    "wm_sig_chart": {
+     "by": "US Federal Aviation Administration",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Ground-Air_Visual_Code_for_Use_by_Survivors.png"
+    }
+   }
+  },
+  "g-water": {
+   "title": "Water",
+   "v": 1,
+   "file": "g-water-1.zip",
+   "bytes": 2655274,
+   "sha256": "4556e3330539c206f13ddec466ddcf76c3588d11915fcbb055819a58a0b5fc0d",
+   "files": {
+    "wm_rainwater_collection": {
+     "n": "wm_rainwater_collection.jpg",
+     "b": 168750,
+     "h": "642e46adc5262bcbd6783aece7a26099bd3c037de0f0dccf804ba6ced5b1ec9c"
+    },
+    "wm_water_kettle": {
+     "n": "wm_water_kettle.jpg",
+     "b": 295319,
+     "h": "503b2b2db298cf122179393dd56d00042ff7a2ad599c8d2f44d0b099baf7cf47"
+    },
+    "wm_water_pump": {
+     "n": "wm_water_pump.jpg",
+     "b": 363968,
+     "h": "ab05b4506dfe1b4b4a00aa8ffe86a48c598ab5bf4f734364152aaf8e7cd80c81"
+    },
+    "wm_water_hollowfibre": {
+     "n": "wm_water_hollowfibre.jpg",
+     "b": 321266,
+     "h": "f5209840d2a015e8e5d74c6db7607cb28a3a82bf567f1d3857bf277472ae9349"
+    },
+    "wm_water_sodis": {
+     "n": "wm_water_sodis.jpg",
+     "b": 327721,
+     "h": "0db76b4fb1d458128b4e5eb359c94ac7bca7af3b457211d3a70caa65eb6e8bc6"
+    },
+    "wm_water_uvpen": {
+     "n": "wm_water_uvpen.jpg",
+     "b": 235899,
+     "h": "e85d244e4566af4e1940b7794efb548088bfa07308389789658391455aa9ee14"
+    },
+    "wm_water_riverbed": {
+     "n": "wm_water_riverbed.jpg",
+     "b": 423385,
+     "h": "ca8756ce11a45d66a3620d8484e48012c0f6fee4b16a621325dbe13f7cbe93e8"
+    },
+    "wm_water_pitstill": {
+     "n": "wm_water_pitstill.jpg",
+     "b": 20935,
+     "h": "6f27159a815b10264df5e393b1cb9d210895ccc2f603824d32d90f7cc82d8813"
+    },
+    "wm_water_tripod": {
+     "n": "wm_water_tripod.jpg",
+     "b": 169486,
+     "h": "e5b2f196d609001590f1e2adfbd962ad174513f38386bd765423f0555909226c"
+    },
+    "wm_water_algae": {
+     "n": "wm_water_algae.jpg",
+     "b": 323982,
+     "h": "8795df3c287a0f1bbd6e9554114c5f27da3389a748d142bac6678b9897214b15"
+    }
+   },
+   "credits": {
+    "wm_rainwater_collection": {
+     "by": "Skrissh2013",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Rainwater_Collection.JPG"
+    },
+    "wm_water_kettle": {
+     "by": "Domalchuk",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Boiling_kettle_over_campfire_in_forest.jpg"
+    },
+    "wm_water_pump": {
+     "by": "NPS, Jim Peaco",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Seven_Mile_Hole_Trail_(22d46b4b-edb2-498b-bc1b-77ba9ccfbdfd).jpg"
+    },
+    "wm_water_hollowfibre": {
+     "by": "Tony Webster",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Katadyn_BeFree_Water_Bottle_0.1-micron_Hollow_Fiber_Filter_(42691095220).jpg"
+    },
+    "wm_water_sodis": {
+     "by": "SODIS Eawag",
+     "lic": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Indonesia-sodis-gross.jpg"
+    },
+    "wm_water_uvpen": {
+     "by": "Coronium",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Steripen_in_use.jpg"
+    },
+    "wm_water_riverbed": {
+     "by": "DFID - UK Department for International Development",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Digging_for_drinking_water_in_a_dry_riverbed_(6220146368).jpg"
+    },
+    "wm_water_pitstill": {
+     "by": "US Army, FM 21-76",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Belowground_still.jpg"
+    },
+    "wm_water_tripod": {
+     "by": "KVDP (released into the public domain by the author)",
+     "lic": "Public domain (author-released)",
+     "lu": "https://commons.wikimedia.org/wiki/Template:PD-self",
+     "src": "https://commons.wikimedia.org/wiki/File:Homemade_waterfilter.jpg"
+    },
+    "wm_water_algae": {
+     "by": "NPS",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Freshwater_Harmful_Algal_Bloom_-_Surface_Mats_(5821b0ee-e708-4d07-87c1-31f9f4e4bc32).jpg"
+    }
+   }
+  },
+  "g-food": {
+   "title": "Food",
+   "v": 1,
+   "file": "g-food-1.zip",
+   "bytes": 1021401,
+   "sha256": "1d7e2c01d7ee7635386788479ca8f635a7cd4eeb30a3582cf8530176f492fcd7",
+   "files": {
+    "wm_food_safety_cut_waste_in_refrigerators_2": {
+     "n": "wm_food_safety_cut_waste_in_refrigerators_2.jpg",
+     "b": 174400,
+     "h": "c0b4a90245f2fea3c9651ea654fa6dab4796f05af67c973db2a8d18b6693a70e"
+    },
+    "wm_food_safety_cut_waste_in_refrigerators_3": {
+     "n": "wm_food_safety_cut_waste_in_refrigerators_3.jpg",
+     "b": 138139,
+     "h": "59e5fa449c2f2f833a5daa53c43f9b2c0c14e592046756bbe575c8e47654de49"
+    },
+    "wm_vorratskammer": {
+     "n": "wm_vorratskammer.jpg",
+     "b": 245859,
+     "h": "45151162493a9bce09ec6fc481fbddafd8cf15fc2933cbef54566e066aeabefe"
+    },
+    "wm_food_fishing": {
+     "n": "wm_food_fishing.jpg",
+     "b": 460820,
+     "h": "e80b6d257a9a7082417a84a5810c72cf3e97813af124ec20119a56ebbf9a7a93"
+    }
+   },
+   "credits": {
+    "wm_food_safety_cut_waste_in_refrigerators_2": {
+     "by": "USDAgov",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20120106-OC-AMW-0078).jpg"
+    },
+    "wm_food_safety_cut_waste_in_refrigerators_3": {
+     "by": "USDAgov",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20120106-OC-AMW-0073).jpg"
+    },
+    "wm_vorratskammer": {
+     "by": "ChristianSW",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Vorratskammer.jpg"
+    },
+    "wm_food_fishing": {
+     "by": "Albarubescens",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Fisherman_in_the_lake_with_fishing_rod.jpg"
+    }
+   }
+  },
+  "g-nav": {
+   "title": "Navigation",
+   "v": 1,
+   "file": "g-nav-1.zip",
+   "bytes": 606256,
+   "sha256": "1411e599cdbf6e71b54493bbebccf83cd23219cbd7768a6a7c03c4b2877361e4",
+   "files": {
+    "wm_nav_thumb": {
+     "n": "wm_nav_thumb.jpg",
+     "b": 150585,
+     "h": "83295135d7c3a7d6b8a835e3fdde65a96a7a18568829936f2a5c676370664ada"
+    },
+    "wm_nav_shadow": {
+     "n": "wm_nav_shadow.jpg",
+     "b": 64296,
+     "h": "a13492a0d99e65241dd3778372fb97605772bd0eb26f39a02025703daad3a54a"
+    },
+    "wm_nav_watch": {
+     "n": "wm_nav_watch.png",
+     "b": 287217,
+     "h": "6d4fb1ca969873d5533487039ad3086913ffc5b0881c47ffbc09605acbb3f106"
+    },
+    "wm_nav_polaris": {
+     "n": "wm_nav_polaris.png",
+     "b": 102094,
+     "h": "746f86f9c3a8f616e69c3a2eda627f75a6f0d18fa67a38b96d9b9836cc7512ad"
+    }
+   },
+   "credits": {
+    "wm_nav_thumb": {
+     "by": "Laurine1122",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Het_duimkompas_met_kaart.jpg"
+    },
+    "wm_nav_shadow": {
+     "by": "US Armed Forces, FM 21-76-1",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Stick_and_Shadow_Method.jpg"
+    },
+    "wm_nav_watch": {
+     "by": "Cmglee",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Using_watch_and_sun_as_compass.svg"
+    },
+    "wm_nav_polaris": {
+     "by": "Sanu N",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Ursa_Major_and_Polaris.svg"
+    }
+   }
+  },
+  "g-desert": {
+   "title": "Desert",
+   "v": 1,
+   "file": "g-desert-1.zip",
+   "bytes": 883639,
+   "sha256": "6b9de5e3cb7733b9303eba6846f89771d34ac9dd414376947b3725620017489d",
+   "files": {
+    "wm_desert_heatsign": {
+     "n": "wm_desert_heatsign.jpg",
+     "b": 170847,
+     "h": "33806442a03a5e8c58e46eff241759dd7181e37f9944617f89b3be9fc1c87cb0"
+    },
+    "wm_desert_floodsign": {
+     "n": "wm_desert_floodsign.jpg",
+     "b": 379049,
+     "h": "791d48a2929c8f7025e3fd07c37730cbbc824d97f0dab1553665b6ccd84851da"
+    },
+    "wm_desert_wash": {
+     "n": "wm_desert_wash.jpg",
+     "b": 332027,
+     "h": "ada0403c266db8a03a4a8d80a392ee4def599cac21a2ba3f7eb151a4100451e9"
+    }
+   },
+   "credits": {
+    "wm_desert_heatsign": {
+     "by": "Graeme Maclean",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Extreme_heat_warning_sign_in_Death_Valley,_California,_USA_(9282).jpg"
+    },
+    "wm_desert_floodsign": {
+     "by": "Famartin",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:2013-09-23_14_21_42_Sign_warning_of_flash_floods_at_the_entrance_to_Capitol_Gorge_from_Capitol_Reef_Scenic_Drive_8.0_miles_from_Utah_State_Route_24.JPG"
+    },
+    "wm_desert_wash": {
+     "by": "heatkernel",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Judaean_Desert_Hike_03.07_-_093_(454191676).jpg"
+    }
+   }
+  },
+  "g-priorities": {
+   "title": "Priorities",
+   "v": 1,
+   "file": "g-priorities-1.zip",
+   "bytes": 460831,
+   "sha256": "2aa6b3cd0e6c6bbd043dca8c8aa4cd0580fe1a6b356a86680e176342e356ec59",
+   "files": {
+    "wm_prio_gear": {
+     "n": "wm_prio_gear.jpg",
+     "b": 459955,
+     "h": "e402da88bb68b1303f9f72bd26eaf066a0b03785817777ab13c9f341aa32c130"
+    }
+   },
+   "credits": {
+    "wm_prio_gear": {
+     "by": "BLM Utah",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Day_1-_Hiking_Essentials_(19444913913).jpg"
+    }
+   }
+  },
+  "g-disasters": {
+   "title": "Disasters",
+   "v": 1,
+   "file": "g-disasters-1.zip",
+   "bytes": 1065447,
+   "sha256": "0c9f905e73b94a4046e096262868792772714bd618d656a5cf16bd427b53469b",
+   "files": {
+    "wm_tsunami_evacuation_route_sign_san_franci": {
+     "n": "wm_tsunami_evacuation_route_sign_san_franci.jpg",
+     "b": 247535,
+     "h": "6b103f77638ed7d231b71200b632593114e3b901deafa9d6110da617274a9121"
+    },
+    "wm_n95mask": {
+     "n": "wm_n95mask.jpg",
+     "b": 106105,
+     "h": "4f98f34a1c37f8322eb869bd4ce0766de62b794701927bf58a1d2f7c70efd2dc"
+    },
+    "wm_menno_hall_hamilton_co_ks_storm_cellar_1": {
+     "n": "wm_menno_hall_hamilton_co_ks_storm_cellar_1.jpg",
+     "b": 433533,
+     "h": "f4a1101dc80001d47b69a5294a7ee50745bce3626f18a6c6ae27156162bcb98d"
+    },
+    "wm_smoke_detector_8560801098": {
+     "n": "wm_smoke_detector_8560801098.jpg",
+     "b": 276201,
+     "h": "1e5e0417aa925527e32789a6cae39de68d449eb9800e104116ba8b01d4d81f59"
+    }
+   },
+   "credits": {
+    "wm_tsunami_evacuation_route_sign_san_franci": {
+     "by": "Steven Lek",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tsunami_evacuation_route_sign_San_Francisco_2019.jpg"
+    },
+    "wm_n95mask": {
+     "by": "Hanabishi",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:N95mask.jpg"
+    },
+    "wm_menno_hall_hamilton_co_ks_storm_cellar_1": {
+     "by": "Ammodramus",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Menno_Hall_(Hamilton_Co_KS)_storm_cellar_1.JPG"
+    },
+    "wm_smoke_detector_8560801098": {
+     "by": "HomeSpot HQ",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Smoke_Detector_(8560801098).jpg"
+    }
+   }
+  },
+  "g-skills": {
+   "title": "Skills",
+   "v": 1,
+   "file": "g-skills-1.zip",
+   "bytes": 722456,
+   "sha256": "8205adfaeaa83741c42eafcd216f7b5cd01b89154b3a9b9db83e5334e12f6b04",
+   "files": {
+    "wm_whetstone_knife_sharpening_2015_01": {
+     "n": "wm_whetstone_knife_sharpening_2015_01.jpg",
+     "b": 154113,
+     "h": "ffcbca702e49dd91985ace6b08550261c9ba49f501948f8f41409c27e0fede95"
+    },
+    "wm_spare_tire_changing_kit_40359111403": {
+     "n": "wm_spare_tire_changing_kit_40359111403.jpg",
+     "b": 403601,
+     "h": "0e43d739c09f495f8e492e5472bd0de1a3cbb73d3062cd534938f003a49ff0a9"
+    },
+    "wm_nato_phonetic_and_morse_code_alphabet": {
+     "n": "wm_nato_phonetic_and_morse_code_alphabet.png",
+     "b": 162937,
+     "h": "a2d57f8732e28e335ac0ac93a9f5f3154a92f868055eec653e45a7206804c8f5"
+    }
+   },
+   "credits": {
+    "wm_whetstone_knife_sharpening_2015_01": {
+     "by": "Didriks",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Whetstone_Knife_Sharpening,_2015-(01).jpg"
+    },
+    "wm_spare_tire_changing_kit_40359111403": {
+     "by": "Steve Rainwater from Irving, US",
+     "lic": "CC BY-SA 2.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Spare_Tire_Changing_Kit_(40359111403).jpg"
+    },
+    "wm_nato_phonetic_and_morse_code_alphabet": {
+     "by": "United States Navy",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:NATO_Phonetic_And_Morse_Code_Alphabet.png"
+    }
+   }
+  },
+  "g-home": {
+   "title": "Home & long-term",
+   "v": 1,
+   "file": "g-home-1.zip",
+   "bytes": 1954815,
+   "sha256": "92f2faffb06598bf369c743dcd687a2543affe643db2485514b9eb87d6942b6e",
+   "files": {
+    "wm_a_touchless_handwashing_tap_and_solid_ba": {
+     "n": "wm_a_touchless_handwashing_tap_and_solid_ba.jpg",
+     "b": 378701,
+     "h": "77a4c25b97be7af3c33355b01ef706f8eccbf3c11cf0ebb9b1c340812bb5ad4a"
+    },
+    "wm_interior_of_a_home_compost_bin_01": {
+     "n": "wm_interior_of_a_home_compost_bin_01.jpg",
+     "b": 422002,
+     "h": "a6e18bfc0df18b8d5dbfcaca9852e4bdef56ce3f17b3120674560cd39449601c"
+    },
+    "wm_the_three_sisters_corn_beans_and_squash": {
+     "n": "wm_the_three_sisters_corn_beans_and_squash.jpg",
+     "b": 431206,
+     "h": "4e7ad7cf31cb994e90381646c986b02c6c8e65b9208b22512bd6df0219e9b530"
+    },
+    "wm_lifting_jars_out_of_canner": {
+     "n": "wm_lifting_jars_out_of_canner.jpg",
+     "b": 213047,
+     "h": "d33c91758982b2997fe27b951982b585d72ff311e514330e060053e7ff547a0b"
+    },
+    "wm_root_cellar_41915940370": {
+     "n": "wm_root_cellar_41915940370.jpg",
+     "b": 332194,
+     "h": "4b7538d68b3a00c2589fb3bd09738903f02a2bcb000e70d89e7b3cc990e60772"
+    },
+    "wm_carbon_monoxide_alarm": {
+     "n": "wm_carbon_monoxide_alarm.jpg",
+     "b": 174423,
+     "h": "f9ce4586bad7192b5c0b913cdb69dd6c11c70241d1adc4db75a58d7ba8c9b052"
+    }
+   },
+   "credits": {
+    "wm_a_touchless_handwashing_tap_and_solid_ba": {
+     "by": "Wabyona Bingi",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:A_touchless_handwashing_tap_and_solid_bar_soap_dispenser_kit.jpg"
+    },
+    "wm_interior_of_a_home_compost_bin_01": {
+     "by": "M&A",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Interior_of_a_home_compost_bin_01.jpg"
+    },
+    "wm_the_three_sisters_corn_beans_and_squash": {
+     "by": "NPS",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:The_Three_Sisters_(corn,_beans_and_squash)_Garden_is_located_in_the_Monument's_Ojibwe_Village_(2cc4c514-1dd8-b71b-0b53-7de19382adff).jpg"
+    },
+    "wm_lifting_jars_out_of_canner": {
+     "by": "Nutrition, Food Safety & Health",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Lifting_jars_out_of_canner.jpg"
+    },
+    "wm_root_cellar_41915940370": {
+     "by": "Patrick Mueller from apex, usa",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Root_Cellar_(41915940370).jpg"
+    },
+    "wm_carbon_monoxide_alarm": {
+     "by": "Santeri Viinam\u00e4ki",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Carbon_monoxide_alarm.jpg"
+    }
+   }
+  },
+  "g-pets": {
+   "title": "Pets",
+   "v": 1,
+   "file": "g-pets-1.zip",
+   "bytes": 304008,
+   "sha256": "ec82177ac8fcaadc346b3bc5a592c9628f7c5e1112ea93c55f5422524912aac1",
+   "files": {
+    "wm_cat_in_soft_side_cat_carrier": {
+     "n": "wm_cat_in_soft_side_cat_carrier.jpg",
+     "b": 303223,
+     "h": "2b27725637eb3aa689c316517ac7824352d48a39333735b8b2f51bf231ef940f"
+    }
+   },
+   "credits": {
+    "wm_cat_in_soft_side_cat_carrier": {
+     "by": "Tylervigen",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Cat_in_soft_side_cat_carrier.jpg"
+    }
+   }
+  }
+ }
+}

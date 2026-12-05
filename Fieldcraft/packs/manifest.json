@@ -826,6 +826,182 @@
      "src": "https://commons.wikimedia.org/wiki/File:Tickremoval.svg"
     }
    }
+  },
+  "g-knots": {
+   "title": "Knots",
+   "v": 1,
+   "file": "g-knots-1.zip",
+   "bytes": 3673796,
+   "sha256": "2e90d977477d9e2e22aa7320960b3feb94e43569f9a5383d6afaaec5e8cbffba",
+   "files": {
+    "wm_knot_barb_kreuzknoten_r_l_l_r_02": {
+     "n": "wm_knot_barb_kreuzknoten_r_l_l_r_02.jpg",
+     "b": 203687,
+     "h": "18a4b9b37844b2e8cc28a80b30aacb77d1f347a826561aa8698e6c50ef86ec65"
+    },
+    "wm_knot_barb_palstek_ir1": {
+     "n": "wm_knot_barb_palstek_ir1.jpg",
+     "b": 150818,
+     "h": "d3a8a72c23533c72238041df26266cbf2015998852db975b5b64edb3014c72df"
+    },
+    "wm_knot_barb_palstek_ir2": {
+     "n": "wm_knot_barb_palstek_ir2.jpg",
+     "b": 134719,
+     "h": "4714c3acbc0f7657fdf85155d4e04792d9d3eaaf0af4c9341c9737b7ce553cb6"
+    },
+    "wm_knot_barb_palstek_ir3": {
+     "n": "wm_knot_barb_palstek_ir3.jpg",
+     "b": 139933,
+     "h": "af21cabd9d0bf7aad084599ca5febb7b6983dc1f5d114f4c51f0973a2929acb0"
+    },
+    "wm_knot_barb_palstek_ir4b": {
+     "n": "wm_knot_barb_palstek_ir4b.png",
+     "b": 1387065,
+     "h": "34010ecd7230221c45ec74bd56ab923b427f8407c40bf6170a748cdd993820b2"
+    },
+    "wm_knot_clove_hitch_abok_11_uscg": {
+     "n": "wm_knot_clove_hitch_abok_11_uscg.jpg",
+     "b": 130101,
+     "h": "9f9fd70d514faff294f41cd4ea440c20eb62440781d6d5581915810bd499ff34"
+    },
+    "wm_knot_two_half_hitches_1": {
+     "n": "wm_knot_two_half_hitches_1.jpg",
+     "b": 195982,
+     "h": "45ce76fb8636a37c679185fccb56f6873171eaa186fcbc2df963320495cdf263"
+    },
+    "wm_knot_two_half_hitches_2": {
+     "n": "wm_knot_two_half_hitches_2.jpg",
+     "b": 167823,
+     "h": "305baf6fc2c340ab88d1f173190647c265538e46ffb7415656d33f6da34da05a"
+    },
+    "wm_knot_two_half_hitches_3": {
+     "n": "wm_knot_two_half_hitches_3.jpg",
+     "b": 163340,
+     "h": "967a1b437a9f616dab948b9f58f1201ba2ad44871c2a6373334db173b045827f"
+    },
+    "wm_knot_taut_line_hitch_howto": {
+     "n": "wm_knot_taut_line_hitch_howto.jpg",
+     "b": 47356,
+     "h": "396779a393b4af98b36f59e7e5f173606fd79a1315d7fa7138752bcda731878e"
+    },
+    "wm_knot_hitch_truckers_abok_1514_uscg": {
+     "n": "wm_knot_hitch_truckers_abok_1514_uscg.jpg",
+     "b": 150363,
+     "h": "78b1646e6c5442ff29b897dc8cd7832407b70cb5784a27183b773c06e381a884"
+    },
+    "wm_knot_sheet_bend_abok_1431_uscg": {
+     "n": "wm_knot_sheet_bend_abok_1431_uscg.jpg",
+     "b": 126939,
+     "h": "e04050b7ea3aa1df02bd66d18bfe3c8f5e77533b60f78723ca276e889b867999"
+    },
+    "wm_knot_loop_figure_8_abok_1047_uscg": {
+     "n": "wm_knot_loop_figure_8_abok_1047_uscg.jpg",
+     "b": 146402,
+     "h": "0c0c99920303af2ae45b84ae7cc9f3235005560ac71640908f730c4ee8205032"
+    },
+    "wm_knot_nodo_prusik": {
+     "n": "wm_knot_nodo_prusik.jpg",
+     "b": 422669,
+     "h": "8fc11af639c72c2102d4dbac967658d7a7f906b8b73c8ccb8f719572d800990b"
+    },
+    "wm_knot_timber_hitch_howto": {
+     "n": "wm_knot_timber_hitch_howto.jpg",
+     "b": 99677,
+     "h": "6d3c5886f4f938eb2272d6f0147b55121dd71794a7e4f63887f93d3e244604b1"
+    }
+   },
+   "credits": {
+    "wm_knot_barb_kreuzknoten_r_l_l_r_02": {
+     "by": "Der Barbar",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Barb._Kreuzknoten_R%C3%BCL_L%C3%BCR_02.jpg"
+    },
+    "wm_knot_barb_palstek_ir1": {
+     "by": "Der Barbar",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR1.jpg"
+    },
+    "wm_knot_barb_palstek_ir2": {
+     "by": "Der Barbar",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR2.jpg"
+    },
+    "wm_knot_barb_palstek_ir3": {
+     "by": "Der Barbar",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR3.jpg"
+    },
+    "wm_knot_barb_palstek_ir4b": {
+     "by": "Der Barbar",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR4b.png"
+    },
+    "wm_knot_clove_hitch_abok_11_uscg": {
+     "by": "USCG PTC Developer",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Clove_Hitch_-_ABoK_11_-_USCG.jpg"
+    },
+    "wm_knot_two_half_hitches_1": {
+     "by": "Smack (assumed by Commons from the copyright claim)",
+     "lic": "Public domain",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_1.jpg"
+    },
+    "wm_knot_two_half_hitches_2": {
+     "by": "Smack (assumed by Commons from the copyright claim)",
+     "lic": "Public domain",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_2.jpg"
+    },
+    "wm_knot_two_half_hitches_3": {
+     "by": "Smack (assumed by Commons from the copyright claim)",
+     "lic": "Public domain",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_3.jpg"
+    },
+    "wm_knot_taut_line_hitch_howto": {
+     "by": "Chris 73",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Taut_Line_Hitch_HowTo.jpg"
+    },
+    "wm_knot_hitch_truckers_abok_1514_uscg": {
+     "by": "USCG PTC Developer",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Hitch-truckers-ABoK_1514-USCG.jpg"
+    },
+    "wm_knot_sheet_bend_abok_1431_uscg": {
+     "by": "USCG PTC Developer",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Sheet_Bend_-_ABoK_1431_-_USCG.jpg"
+    },
+    "wm_knot_loop_figure_8_abok_1047_uscg": {
+     "by": "USCG PTC Developer",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Loop-figure_8-ABoK_1047-USCG.jpg"
+    },
+    "wm_knot_nodo_prusik": {
+     "by": "AnticheSere (assumed by Commons)",
+     "lic": "Public domain",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Nodo-prusik.JPG"
+    },
+    "wm_knot_timber_hitch_howto": {
+     "by": "Chris 73",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Timber_Hitch_HowTo.jpg"
+    }
+   }
   }
  }
 }

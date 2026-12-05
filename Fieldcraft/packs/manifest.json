@@ -752,25 +752,35 @@
   },
   "g-medical": {
    "title": "First aid",
-   "v": 1,
-   "file": "g-medical-1.zip",
-   "bytes": 657457,
-   "sha256": "28047a71966b1d34289027c1beeceadde0a0a0f39b96c738cf54088115207874",
+   "v": 2,
+   "file": "g-medical-2.zip",
+   "bytes": 2424560,
+   "sha256": "04fae870b692ad5fc0e686d44ee3f1c65047ca7ef685e0eb82ae402c7dd9c480",
    "files": {
-    "wm_med_tourniquet": {
-     "n": "wm_med_tourniquet.jpg",
-     "b": 259792,
-     "h": "511b2569a9d31a57d66b1590e7403b2733d2f40cfb1fc8854874b5bd0cecebb6"
+    "wm_med_cpr_hands": {
+     "n": "wm_med_cpr_hands.png",
+     "b": 293491,
+     "h": "ce5a174a8af3a27e6e8eb42ebefd5efd34aac3a8bde85337285630fc38145de0"
     },
-    "wm_med_sling": {
-     "n": "wm_med_sling.jpg",
-     "b": 19100,
-     "h": "ed1355070bb94b5da3a9f87a85f5154496f030b9026320fca6b2e3c82a1f64fc"
+    "wm_med_heimlich": {
+     "n": "wm_med_heimlich.png",
+     "b": 448945,
+     "h": "1a5e1e778dbbefb89b744dc16228cd7e1623bd02f0de9506c98dc7abc1e006cf"
     },
-    "wm_med_pib": {
-     "n": "wm_med_pib.jpg",
-     "b": 221502,
-     "h": "14b1cbc977f710dcdf51480355f74c817f0ac260da88d9bb413f3d3049b14a08"
+    "wm_med_backblows": {
+     "n": "wm_med_backblows.jpg",
+     "b": 114137,
+     "h": "45e4888d1da4979b2e1a4af8e5ebe25f220cdf019b6b1f955ddfdb5001bc9d7d"
+    },
+    "wm_med_recovery": {
+     "n": "wm_med_recovery.png",
+     "b": 1258820,
+     "h": "36254d392f130e6118ae50701b6f6468edc5b937cb5d4cd4fa14be56738d8322"
+    },
+    "wm_med_thigh": {
+     "n": "wm_med_thigh.jpg",
+     "b": 151172,
+     "h": "b52e4f058c20657c12f11259dece4a10cec5d73693c8f651202ec16c0b385827"
     },
     "wm_med_tick": {
      "n": "wm_med_tick.png",
@@ -779,23 +789,35 @@
     }
    },
    "credits": {
-    "wm_med_tourniquet": {
-     "by": "U.S. Army JMRC, Spc. Esmeralda Cervantes",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tourniquet_Application_(6242743).jpg"
+    "wm_med_cpr_hands": {
+     "by": "BruceBlaus",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:CPR_Adult_Chest_Compression.png"
     },
-    "wm_med_sling": {
-     "by": "U.S. Navy",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Forearm_splint.jpg"
+    "wm_med_heimlich": {
+     "by": "BruceBlaus",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Heimlich_Adult_%26_Child.png"
     },
-    "wm_med_pib": {
-     "by": "Rwfabc",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Pressure_immobilisation_technique_on_arm.jpg"
+    "wm_med_backblows": {
+     "by": "Trakotako",
+     "lic": "CC BY-SA 4.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Back_blows_(back_slaps)_against_choking_for_adult_people.jpg"
+    },
+    "wm_med_recovery": {
+     "by": "Grummelbacke",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Stabile_seitenlage.png"
+    },
+    "wm_med_thigh": {
+     "by": "Mikael H\u00e4ggstr\u00f6m, M.D.",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Intramuscular_site_of_adrenaline.jpg"
     },
     "wm_med_tick": {
      "by": "Doc James (vector: Pixelsquid)",

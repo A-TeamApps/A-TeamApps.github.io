@@ -831,8 +831,8 @@
    "title": "Knots",
    "v": 1,
    "file": "g-knots-1.zip",
-   "bytes": 3673796,
-   "sha256": "2e90d977477d9e2e22aa7320960b3feb94e43569f9a5383d6afaaec5e8cbffba",
+   "bytes": 3673709,
+   "sha256": "ea2da498b888d4fca2a55b3e00d2bb447bc4054e9eebbebf1dd12ccc416c51c7",
    "files": {
     "wm_knot_barb_kreuzknoten_r_l_l_r_02": {
      "n": "wm_knot_barb_kreuzknoten_r_l_l_r_02.jpg",
@@ -948,20 +948,20 @@
      "src": "https://commons.wikimedia.org/wiki/File:Clove_Hitch_-_ABoK_11_-_USCG.jpg"
     },
     "wm_knot_two_half_hitches_1": {
-     "by": "Smack (assumed by Commons from the copyright claim)",
-     "lic": "Public domain",
+     "by": "Smack",
+     "lic": "Public domain (author-released)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
      "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_1.jpg"
     },
     "wm_knot_two_half_hitches_2": {
-     "by": "Smack (assumed by Commons from the copyright claim)",
-     "lic": "Public domain",
+     "by": "Smack",
+     "lic": "Public domain (author-released)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
      "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_2.jpg"
     },
     "wm_knot_two_half_hitches_3": {
-     "by": "Smack (assumed by Commons from the copyright claim)",
-     "lic": "Public domain",
+     "by": "Smack",
+     "lic": "Public domain (author-released)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
      "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_3.jpg"
     },
@@ -990,8 +990,8 @@
      "src": "https://commons.wikimedia.org/wiki/File:Loop-figure_8-ABoK_1047-USCG.jpg"
     },
     "wm_knot_nodo_prusik": {
-     "by": "AnticheSere (assumed by Commons)",
-     "lic": "Public domain",
+     "by": "AnticheSere",
+     "lic": "Public domain (author-released)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
      "src": "https://commons.wikimedia.org/wiki/File:Nodo-prusik.JPG"
     },

@@ -749,6 +749,61 @@
      "src": "https://commons.wikimedia.org/wiki/File:Cat_in_soft_side_cat_carrier.jpg"
     }
    }
+  },
+  "g-medical": {
+   "title": "First aid",
+   "v": 1,
+   "file": "g-medical-1.zip",
+   "bytes": 657457,
+   "sha256": "28047a71966b1d34289027c1beeceadde0a0a0f39b96c738cf54088115207874",
+   "files": {
+    "wm_med_tourniquet": {
+     "n": "wm_med_tourniquet.jpg",
+     "b": 259792,
+     "h": "511b2569a9d31a57d66b1590e7403b2733d2f40cfb1fc8854874b5bd0cecebb6"
+    },
+    "wm_med_sling": {
+     "n": "wm_med_sling.jpg",
+     "b": 19100,
+     "h": "ed1355070bb94b5da3a9f87a85f5154496f030b9026320fca6b2e3c82a1f64fc"
+    },
+    "wm_med_pib": {
+     "n": "wm_med_pib.jpg",
+     "b": 221502,
+     "h": "14b1cbc977f710dcdf51480355f74c817f0ac260da88d9bb413f3d3049b14a08"
+    },
+    "wm_med_tick": {
+     "n": "wm_med_tick.png",
+     "b": 155087,
+     "h": "bfdde695a6ba1d1091e1b52a49f8a5f826236f42423f372fa75a7392d773823e"
+    }
+   },
+   "credits": {
+    "wm_med_tourniquet": {
+     "by": "U.S. Army JMRC, Spc. Esmeralda Cervantes",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tourniquet_Application_(6242743).jpg"
+    },
+    "wm_med_sling": {
+     "by": "U.S. Navy",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Forearm_splint.jpg"
+    },
+    "wm_med_pib": {
+     "by": "Rwfabc",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Pressure_immobilisation_technique_on_arm.jpg"
+    },
+    "wm_med_tick": {
+     "by": "Doc James (vector: Pixelsquid)",
+     "lic": "Public domain (author-released)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Tickremoval.svg"
+    }
+   }
   }
  }
 }

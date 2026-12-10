@@ -1005,10 +1005,10 @@
   },
   "g-vehicle": {
    "title": "Vehicle breakdown",
-   "v": 1,
-   "file": "g-vehicle-1.zip",
-   "bytes": 1687787,
-   "sha256": "336a952f50219931446f508f5243117b9612dd285cd888d3844fa99a5680a7cc",
+   "v": 2,
+   "file": "g-vehicle-2.zip",
+   "bytes": 1544461,
+   "sha256": "931809de82464e6f8106562a3333ba19f2a9dc79f0a5b7e36b0eaa8f1759597e",
    "files": {
     "wm_veh_push": {
      "n": "wm_veh_push.jpg",
@@ -1022,8 +1022,8 @@
     },
     "wm_veh_fire": {
      "n": "wm_veh_fire.jpg",
-     "b": 478194,
-     "h": "62d38518eacf2e6f9e7d588fe27e378e7d60856df9b4a18b907993cde796c075"
+     "b": 334853,
+     "h": "baf5ee406fe420e77f7d727c7cc6cf47a894091a4fd6d5bdd81cd0428f6e43b2"
     },
     "wm_veh_flood": {
      "n": "wm_veh_flood.jpg",
@@ -1060,10 +1060,10 @@
      "src": "https://commons.wikimedia.org/wiki/File:Towncar_stuck_in_snow.jpg"
     },
     "wm_veh_fire": {
-     "by": "Cullen328",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Auto_fire_Vallejo_1.jpg"
+     "by": "VynedJ",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Burning_car_on_Isokaari_20241223.jpg"
     },
     "wm_veh_flood": {
      "by": "Collins, Tudor Washington, 1898-1970, photographer",

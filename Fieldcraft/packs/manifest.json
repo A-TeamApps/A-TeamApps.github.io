@@ -1002,6 +1002,94 @@
      "src": "https://commons.wikimedia.org/wiki/File:Timber_Hitch_HowTo.jpg"
     }
    }
+  },
+  "g-vehicle": {
+   "title": "Vehicle breakdown",
+   "v": 1,
+   "file": "g-vehicle-1.zip",
+   "bytes": 1687787,
+   "sha256": "336a952f50219931446f508f5243117b9612dd285cd888d3844fa99a5680a7cc",
+   "files": {
+    "wm_veh_push": {
+     "n": "wm_veh_push.jpg",
+     "b": 222192,
+     "h": "97c87718a3b5ad9a23c5465fcfc2264d03ba05d37c237108a9cf62183eb4c7b1"
+    },
+    "wm_veh_towncar": {
+     "n": "wm_veh_towncar.jpg",
+     "b": 386405,
+     "h": "350f9b4795855aa3b07d2081939dad53f8bcc5f0e882a96cd16daa0ba98ae7a0"
+    },
+    "wm_veh_fire": {
+     "n": "wm_veh_fire.jpg",
+     "b": 478194,
+     "h": "62d38518eacf2e6f9e7d588fe27e378e7d60856df9b4a18b907993cde796c075"
+    },
+    "wm_veh_flood": {
+     "n": "wm_veh_flood.jpg",
+     "b": 133114,
+     "h": "11e733c2dd2b677089fbea14bb46c6f9f74911d7e2839ffa16fbb34d345c0107"
+    },
+    "wm_veh_spare": {
+     "n": "wm_veh_spare.jpg",
+     "b": 53902,
+     "h": "6b00e4279e967ee92853155e06871231038017801324869be5577f184b7aed00"
+    },
+    "wm_veh_kit": {
+     "n": "wm_veh_kit.jpg",
+     "b": 144612,
+     "h": "67985339b839730e84f37402431a89b0898bb30cdd1b92834af8c18ea9a0e587"
+    },
+    "wm_veh_winter": {
+     "n": "wm_veh_winter.jpg",
+     "b": 266130,
+     "h": "2921522f4820ee31b0bcfbd0f56ee21268ee44c8accfbc2801746d5eb53f2e72"
+    }
+   },
+   "credits": {
+    "wm_veh_push": {
+     "by": "The National Guard (Texas National Guard)",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Texas_National_Guard_-_Car_Stuck_in_Snow_Abilene,_Texas_Feb_2021.jpg"
+    },
+    "wm_veh_towncar": {
+     "by": "Nicholas Weiner at English Wikipedia",
+     "lic": "Public domain (author-released)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Towncar_stuck_in_snow.jpg"
+    },
+    "wm_veh_fire": {
+     "by": "Cullen328",
+     "lic": "CC BY-SA 3.0",
+     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Auto_fire_Vallejo_1.jpg"
+    },
+    "wm_veh_flood": {
+     "by": "Collins, Tudor Washington, 1898-1970, photographer",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Broken_down_car_on_flooded_road_(AM_87663-1).jpg"
+    },
+    "wm_veh_spare": {
+     "by": "Kurt Nordstrom from Ponder, TX, USA",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Normal_tire,_spare_and_jack.jpg"
+    },
+    "wm_veh_kit": {
+     "by": "Oregon Department of Transportation",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0",
+     "src": "https://commons.wikimedia.org/wiki/File:EmergencyKit_(51799078467).jpg"
+    },
+    "wm_veh_winter": {
+     "by": "OregonDOT",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0",
+     "src": "https://commons.wikimedia.org/wiki/File:Winter_Driving_Media_Event_-_53303481459.jpg"
+    }
+   }
   }
  }
 }

@@ -3,7 +3,6 @@
  "base": "https://a-teamapps.github.io/Fieldcraft/packs/",
  "packs": {
   "g-fire": {
-   "title": "Fire",
    "v": 1,
    "file": "g-fire-1.zip",
    "bytes": 1610479,
@@ -40,47 +39,9 @@
      "h": "d56a6edcccefaf11af73a706ab100a98dc9ac0f24dc45f721190c2acf1951104"
     }
    },
-   "credits": {
-    "wm_fire_teepee": {
-     "by": "Skilled Survivor",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Teepee_Camp_Fire_in_the_Pacific_Northwest.jpg"
-    },
-    "wm_fire_logcabin": {
-     "by": "Jim Thomas",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Log_cabin_fire.png"
-    },
-    "wm_fire_star": {
-     "by": "Jim Thomas",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Star_fire.png"
-    },
-    "wm_fire_ferro": {
-     "by": "tom_bullock",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Ferrocerium.jpg"
-    },
-    "wm_fire_reflector": {
-     "by": "United States Army",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Field-expedient_lean-to_and_fire_reflector.jpg"
-    },
-    "wm_fire_tinder": {
-     "by": "Simplificationalizer",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Poplar_tinder_bundle.png"
-    }
-   }
+   "title": "Fire"
   },
   "g-shelter": {
-   "title": "Shelter",
    "v": 1,
    "file": "g-shelter-1.zip",
    "bytes": 2032494,
@@ -132,65 +93,9 @@
      "h": "70411e27a3381b06966c5ec10413200653912d4a8e1fee9fdeb7269b965cd2d0"
     }
    },
-   "credits": {
-    "wm_tarp_camp_at_cherokee_flats_2666141653": {
-     "by": "Joseph from Cabin On The Road, USA",
-     "lic": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tarp_Camp_at_Cherokee_Flats_(2666141653).jpg"
-    },
-    "wm_don_t_forget_a_tarp_1a132339_9f55_439b_a": {
-     "by": "National Park Service",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Don't_Forget_a_Tarp!_(1a132339-9f55-439b-ac0f-244e244cb12f).jpg"
-    },
-    "wm_shel_poncho": {
-     "by": "United States Army",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Poncho_lean-to.jpg"
-    },
-    "wm_tarp_camp_on_ralston_island_3693282054": {
-     "by": "Joseph from Cabin On The Road, USA",
-     "lic": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tarp_Camp_on_Ralston_Island_(3693282054).jpg"
-    },
-    "wm_shel_leanto": {
-     "by": "Virginia State Parks staff",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Learning_how_to_build_a_lean_to_shelter_(16603057923).jpg"
-    },
-    "wm_shel_debris": {
-     "by": "U.S. Army",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Debris_hut.gif"
-    },
-    "wm_shel_quinzee": {
-     "by": "NPS / Jacob W. Frank, Yellowstone National Park",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Backcountry_camping_quinzee_(27858666389).jpg"
-    },
-    "wm_shel_snowcave": {
-     "by": "Tina Shaw / US Fish and Wildlife Service",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Snow_cave_(5419973795).jpg"
-    },
-    "wm_shel_treepit": {
-     "by": "U.S. Army (FM 21-76)",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tree-pit_snow_shelter.jpg"
-    }
-   }
+   "title": "Shelter"
   },
   "g-signal": {
-   "title": "Signalling",
    "v": 1,
    "file": "g-signal-1.zip",
    "bytes": 873311,
@@ -222,41 +127,9 @@
      "h": "be10c23bce8a08080be84b2dd8a394dda5716d61dacde149c38a7fb96e278676"
     }
    },
-   "credits": {
-    "wm_sig_mirror1": {
-     "by": "US Air Force, Airman 1st Class Jesse Shipps",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Glass_MIL-M-18371E_Type_II_Signal_Mirror_3x5.jpg"
-    },
-    "wm_sig_mirror2": {
-     "by": "US Marine Corps, Cpl. Michael L. Haas",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Signal_mirror_2x3_plastic_USMC.jpg"
-    },
-    "wm_sig_yes": {
-     "by": "Nicola V\u00e4h\u00e4talo",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Ground_to_air_signaling_-_yes.jpg"
-    },
-    "wm_sig_no": {
-     "by": "Nicola V\u00e4h\u00e4talo",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Ground_to_air_signaling_-_no.jpg"
-    },
-    "wm_sig_chart": {
-     "by": "US Federal Aviation Administration",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Ground-Air_Visual_Code_for_Use_by_Survivors.png"
-    }
-   }
+   "title": "Signalling"
   },
   "g-water": {
-   "title": "Water",
    "v": 1,
    "file": "g-water-1.zip",
    "bytes": 2655274,
@@ -313,71 +186,9 @@
      "h": "8795df3c287a0f1bbd6e9554114c5f27da3389a748d142bac6678b9897214b15"
     }
    },
-   "credits": {
-    "wm_rainwater_collection": {
-     "by": "Skrissh2013",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Rainwater_Collection.JPG"
-    },
-    "wm_water_kettle": {
-     "by": "Domalchuk",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Boiling_kettle_over_campfire_in_forest.jpg"
-    },
-    "wm_water_pump": {
-     "by": "NPS, Jim Peaco",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Seven_Mile_Hole_Trail_(22d46b4b-edb2-498b-bc1b-77ba9ccfbdfd).jpg"
-    },
-    "wm_water_hollowfibre": {
-     "by": "Tony Webster",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Katadyn_BeFree_Water_Bottle_0.1-micron_Hollow_Fiber_Filter_(42691095220).jpg"
-    },
-    "wm_water_sodis": {
-     "by": "SODIS Eawag",
-     "lic": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Indonesia-sodis-gross.jpg"
-    },
-    "wm_water_uvpen": {
-     "by": "Coronium",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Steripen_in_use.jpg"
-    },
-    "wm_water_riverbed": {
-     "by": "DFID - UK Department for International Development",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Digging_for_drinking_water_in_a_dry_riverbed_(6220146368).jpg"
-    },
-    "wm_water_pitstill": {
-     "by": "US Army, FM 21-76",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Belowground_still.jpg"
-    },
-    "wm_water_tripod": {
-     "by": "KVDP (released into the public domain by the author)",
-     "lic": "Public domain (author-released)",
-     "lu": "https://commons.wikimedia.org/wiki/Template:PD-self",
-     "src": "https://commons.wikimedia.org/wiki/File:Homemade_waterfilter.jpg"
-    },
-    "wm_water_algae": {
-     "by": "NPS",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Freshwater_Harmful_Algal_Bloom_-_Surface_Mats_(5821b0ee-e708-4d07-87c1-31f9f4e4bc32).jpg"
-    }
-   }
+   "title": "Water"
   },
   "g-food": {
-   "title": "Food",
    "v": 1,
    "file": "g-food-1.zip",
    "bytes": 1021401,
@@ -404,35 +215,9 @@
      "h": "e80b6d257a9a7082417a84a5810c72cf3e97813af124ec20119a56ebbf9a7a93"
     }
    },
-   "credits": {
-    "wm_food_safety_cut_waste_in_refrigerators_2": {
-     "by": "USDAgov",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20120106-OC-AMW-0078).jpg"
-    },
-    "wm_food_safety_cut_waste_in_refrigerators_3": {
-     "by": "USDAgov",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20120106-OC-AMW-0073).jpg"
-    },
-    "wm_vorratskammer": {
-     "by": "ChristianSW",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Vorratskammer.jpg"
-    },
-    "wm_food_fishing": {
-     "by": "Albarubescens",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Fisherman_in_the_lake_with_fishing_rod.jpg"
-    }
-   }
+   "title": "Food"
   },
   "g-nav": {
-   "title": "Navigation",
    "v": 1,
    "file": "g-nav-1.zip",
    "bytes": 606256,
@@ -459,35 +244,9 @@
      "h": "746f86f9c3a8f616e69c3a2eda627f75a6f0d18fa67a38b96d9b9836cc7512ad"
     }
    },
-   "credits": {
-    "wm_nav_thumb": {
-     "by": "Laurine1122",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Het_duimkompas_met_kaart.jpg"
-    },
-    "wm_nav_shadow": {
-     "by": "US Armed Forces, FM 21-76-1",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Stick_and_Shadow_Method.jpg"
-    },
-    "wm_nav_watch": {
-     "by": "Cmglee",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Using_watch_and_sun_as_compass.svg"
-    },
-    "wm_nav_polaris": {
-     "by": "Sanu N",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Ursa_Major_and_Polaris.svg"
-    }
-   }
+   "title": "Navigation"
   },
   "g-desert": {
-   "title": "Desert",
    "v": 1,
    "file": "g-desert-1.zip",
    "bytes": 883639,
@@ -509,29 +268,9 @@
      "h": "ada0403c266db8a03a4a8d80a392ee4def599cac21a2ba3f7eb151a4100451e9"
     }
    },
-   "credits": {
-    "wm_desert_heatsign": {
-     "by": "Graeme Maclean",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Extreme_heat_warning_sign_in_Death_Valley,_California,_USA_(9282).jpg"
-    },
-    "wm_desert_floodsign": {
-     "by": "Famartin",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:2013-09-23_14_21_42_Sign_warning_of_flash_floods_at_the_entrance_to_Capitol_Gorge_from_Capitol_Reef_Scenic_Drive_8.0_miles_from_Utah_State_Route_24.JPG"
-    },
-    "wm_desert_wash": {
-     "by": "heatkernel",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Judaean_Desert_Hike_03.07_-_093_(454191676).jpg"
-    }
-   }
+   "title": "Desert"
   },
   "g-priorities": {
-   "title": "Priorities",
    "v": 1,
    "file": "g-priorities-1.zip",
    "bytes": 460831,
@@ -543,17 +282,9 @@
      "h": "e402da88bb68b1303f9f72bd26eaf066a0b03785817777ab13c9f341aa32c130"
     }
    },
-   "credits": {
-    "wm_prio_gear": {
-     "by": "BLM Utah",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Day_1-_Hiking_Essentials_(19444913913).jpg"
-    }
-   }
+   "title": "Priorities"
   },
   "g-disasters": {
-   "title": "Disasters",
    "v": 1,
    "file": "g-disasters-1.zip",
    "bytes": 1065447,
@@ -580,35 +311,9 @@
      "h": "1e5e0417aa925527e32789a6cae39de68d449eb9800e104116ba8b01d4d81f59"
     }
    },
-   "credits": {
-    "wm_tsunami_evacuation_route_sign_san_franci": {
-     "by": "Steven Lek",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tsunami_evacuation_route_sign_San_Francisco_2019.jpg"
-    },
-    "wm_n95mask": {
-     "by": "Hanabishi",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:N95mask.jpg"
-    },
-    "wm_menno_hall_hamilton_co_ks_storm_cellar_1": {
-     "by": "Ammodramus",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Menno_Hall_(Hamilton_Co_KS)_storm_cellar_1.JPG"
-    },
-    "wm_smoke_detector_8560801098": {
-     "by": "HomeSpot HQ",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Smoke_Detector_(8560801098).jpg"
-    }
-   }
+   "title": "Disasters"
   },
   "g-skills": {
-   "title": "Skills",
    "v": 1,
    "file": "g-skills-1.zip",
    "bytes": 722456,
@@ -630,29 +335,9 @@
      "h": "a2d57f8732e28e335ac0ac93a9f5f3154a92f868055eec653e45a7206804c8f5"
     }
    },
-   "credits": {
-    "wm_whetstone_knife_sharpening_2015_01": {
-     "by": "Didriks",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Whetstone_Knife_Sharpening,_2015-(01).jpg"
-    },
-    "wm_spare_tire_changing_kit_40359111403": {
-     "by": "Steve Rainwater from Irving, US",
-     "lic": "CC BY-SA 2.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Spare_Tire_Changing_Kit_(40359111403).jpg"
-    },
-    "wm_nato_phonetic_and_morse_code_alphabet": {
-     "by": "United States Navy",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:NATO_Phonetic_And_Morse_Code_Alphabet.png"
-    }
-   }
+   "title": "Skills"
   },
   "g-home": {
-   "title": "Home & long-term",
    "v": 1,
    "file": "g-home-1.zip",
    "bytes": 1954815,
@@ -689,47 +374,9 @@
      "h": "f9ce4586bad7192b5c0b913cdb69dd6c11c70241d1adc4db75a58d7ba8c9b052"
     }
    },
-   "credits": {
-    "wm_a_touchless_handwashing_tap_and_solid_ba": {
-     "by": "Wabyona Bingi",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:A_touchless_handwashing_tap_and_solid_bar_soap_dispenser_kit.jpg"
-    },
-    "wm_interior_of_a_home_compost_bin_01": {
-     "by": "M&A",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Interior_of_a_home_compost_bin_01.jpg"
-    },
-    "wm_the_three_sisters_corn_beans_and_squash": {
-     "by": "NPS",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:The_Three_Sisters_(corn,_beans_and_squash)_Garden_is_located_in_the_Monument's_Ojibwe_Village_(2cc4c514-1dd8-b71b-0b53-7de19382adff).jpg"
-    },
-    "wm_lifting_jars_out_of_canner": {
-     "by": "Nutrition, Food Safety & Health",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Lifting_jars_out_of_canner.jpg"
-    },
-    "wm_root_cellar_41915940370": {
-     "by": "Patrick Mueller from apex, usa",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Root_Cellar_(41915940370).jpg"
-    },
-    "wm_carbon_monoxide_alarm": {
-     "by": "Santeri Viinam\u00e4ki",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Carbon_monoxide_alarm.jpg"
-    }
-   }
+   "title": "Home & long-term"
   },
   "g-pets": {
-   "title": "Pets",
    "v": 1,
    "file": "g-pets-1.zip",
    "bytes": 304008,
@@ -741,17 +388,9 @@
      "h": "2b27725637eb3aa689c316517ac7824352d48a39333735b8b2f51bf231ef940f"
     }
    },
-   "credits": {
-    "wm_cat_in_soft_side_cat_carrier": {
-     "by": "Tylervigen",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Cat_in_soft_side_cat_carrier.jpg"
-    }
-   }
+   "title": "Pets"
   },
   "g-medical": {
-   "title": "First aid",
    "v": 2,
    "file": "g-medical-2.zip",
    "bytes": 2424560,
@@ -788,47 +427,9 @@
      "h": "bfdde695a6ba1d1091e1b52a49f8a5f826236f42423f372fa75a7392d773823e"
     }
    },
-   "credits": {
-    "wm_med_cpr_hands": {
-     "by": "BruceBlaus",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:CPR_Adult_Chest_Compression.png"
-    },
-    "wm_med_heimlich": {
-     "by": "BruceBlaus",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Heimlich_Adult_%26_Child.png"
-    },
-    "wm_med_backblows": {
-     "by": "Trakotako",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Back_blows_(back_slaps)_against_choking_for_adult_people.jpg"
-    },
-    "wm_med_recovery": {
-     "by": "Grummelbacke",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Stabile_seitenlage.png"
-    },
-    "wm_med_thigh": {
-     "by": "Mikael H\u00e4ggstr\u00f6m, M.D.",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Intramuscular_site_of_adrenaline.jpg"
-    },
-    "wm_med_tick": {
-     "by": "Doc James (vector: Pixelsquid)",
-     "lic": "Public domain (author-released)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Tickremoval.svg"
-    }
-   }
+   "title": "First aid"
   },
   "g-knots": {
-   "title": "Knots",
    "v": 1,
    "file": "g-knots-1.zip",
    "bytes": 3673709,
@@ -910,101 +511,191 @@
      "h": "6d3c5886f4f938eb2272d6f0147b55121dd71794a7e4f63887f93d3e244604b1"
     }
    },
-   "credits": {
-    "wm_knot_barb_kreuzknoten_r_l_l_r_02": {
-     "by": "Der Barbar",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Barb._Kreuzknoten_R%C3%BCL_L%C3%BCR_02.jpg"
+   "title": "Knots"
+  },
+  "g-outage": {
+   "v": 1,
+   "file": "g-outage-1.zip",
+   "bytes": 756646,
+   "sha256": "02e31c3f98ed9b44188bfae38073499beb7eb8ae47539ade4c483bddc5332983",
+   "files": {
+    "wm_pwr_genlabel": {
+     "n": "wm_pwr_genlabel.jpg",
+     "b": 36642,
+     "h": "0e4aefa949e3f32fc7305656ce7d0bb71292142d1496eb1f7a0daf6d3de332bf"
     },
-    "wm_knot_barb_palstek_ir1": {
-     "by": "Der Barbar",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR1.jpg"
+    "wm_pwr_coalarm": {
+     "n": "wm_pwr_coalarm.jpg",
+     "b": 112984,
+     "h": "f5526415a6c795659217c21f146233759cb342f7c86f93c020fa44d66de8c855"
     },
-    "wm_knot_barb_palstek_ir2": {
-     "by": "Der Barbar",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR2.jpg"
+    "wm_pwr_fridgetherm": {
+     "n": "wm_pwr_fridgetherm.jpg",
+     "b": 138139,
+     "h": "59e5fa449c2f2f833a5daa53c43f9b2c0c14e592046756bbe575c8e47654de49"
     },
-    "wm_knot_barb_palstek_ir3": {
-     "by": "Der Barbar",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR3.jpg"
+    "wm_pwr_cooler": {
+     "n": "wm_pwr_cooler.jpg",
+     "b": 30798,
+     "h": "e06b3e42bd5f138c0f36498988fd04d63e27735f91fe40a1acc43d6332fb4ad2"
     },
-    "wm_knot_barb_palstek_ir4b": {
-     "by": "Der Barbar",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Barb._Palstek_IR4b.png"
+    "wm_pwr_lantern": {
+     "n": "wm_pwr_lantern.jpg",
+     "b": 145597,
+     "h": "46f8371bfd3f5e8becad41f431aedd551865b08fc736977fecb115ad002022a2"
     },
-    "wm_knot_clove_hitch_abok_11_uscg": {
-     "by": "USCG PTC Developer",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Clove_Hitch_-_ABoK_11_-_USCG.jpg"
+    "wm_pwr_station": {
+     "n": "wm_pwr_station.jpg",
+     "b": 205870,
+     "h": "42ebc51f7e461334732c35484fe472162e2cc72aae8cad7b6e5734433fd9e6d0"
     },
-    "wm_knot_two_half_hitches_1": {
-     "by": "Smack",
-     "lic": "Public domain (author-released)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_1.jpg"
-    },
-    "wm_knot_two_half_hitches_2": {
-     "by": "Smack",
-     "lic": "Public domain (author-released)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_2.jpg"
-    },
-    "wm_knot_two_half_hitches_3": {
-     "by": "Smack",
-     "lic": "Public domain (author-released)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Two_half_hitches_3.jpg"
-    },
-    "wm_knot_taut_line_hitch_howto": {
-     "by": "Chris 73",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Taut_Line_Hitch_HowTo.jpg"
-    },
-    "wm_knot_hitch_truckers_abok_1514_uscg": {
-     "by": "USCG PTC Developer",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Hitch-truckers-ABoK_1514-USCG.jpg"
-    },
-    "wm_knot_sheet_bend_abok_1431_uscg": {
-     "by": "USCG PTC Developer",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Sheet_Bend_-_ABoK_1431_-_USCG.jpg"
-    },
-    "wm_knot_loop_figure_8_abok_1047_uscg": {
-     "by": "USCG PTC Developer",
-     "lic": "CC BY-SA 4.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Loop-figure_8-ABoK_1047-USCG.jpg"
-    },
-    "wm_knot_nodo_prusik": {
-     "by": "AnticheSere",
-     "lic": "Public domain (author-released)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Nodo-prusik.JPG"
-    },
-    "wm_knot_timber_hitch_howto": {
-     "by": "Chris 73",
-     "lic": "CC BY-SA 3.0",
-     "lu": "https://creativecommons.org/licenses/by-sa/3.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Timber_Hitch_HowTo.jpg"
+    "wm_pwr_downedline": {
+     "n": "wm_pwr_downedline.jpg",
+     "b": 83210,
+     "h": "a39cc3e9b304ae676d8b094725134bd58a5bea80a720913088d865cd9da8762c"
     }
-   }
+   },
+   "title": "Power outages"
+  },
+  "g-tornado": {
+   "v": 1,
+   "file": "g-tornado-1.zip",
+   "bytes": 772824,
+   "sha256": "c953bedfe193571a78b3d9f97823a465a6f4c309e03523c090542ddd4c46a9f1",
+   "files": {
+    "wm_tor_mobilehomes": {
+     "n": "wm_tor_mobilehomes.jpg",
+     "b": 340129,
+     "h": "117b27d4be8dee74f553add687623a6e5f8d61826a6703b071cac1eb7bec5bcd"
+    },
+    "wm_tor_funnel": {
+     "n": "wm_tor_funnel.jpg",
+     "b": 63313,
+     "h": "7b443cc90f9a7dabcff9cd5bf967d9e5fb7c0101de1cae4ce2f21d3e225ad6a2"
+    },
+    "wm_tor_saferoom": {
+     "n": "wm_tor_saferoom.jpg",
+     "b": 367330,
+     "h": "47e6ef245117eb08404991eb2794f88ba5b099e4abc2d6b2e4e56ca41bf94265"
+    }
+   },
+   "title": "Tornadoes"
+  },
+  "g-flood": {
+   "v": 1,
+   "file": "g-flood-1.zip",
+   "bytes": 851975,
+   "sha256": "68d5c4fc2b3e26ff3844204ca1264ae70c4adbf10f0be50d9b4470cdd16301af",
+   "files": {
+    "wm_fl_sandbags": {
+     "n": "wm_fl_sandbags.jpg",
+     "b": 214004,
+     "h": "e091f9ffbd9c569b22a5eabf612a4965fbdc4c5977071cc15bde90fed7607c79"
+    },
+    "wm_fl_debris": {
+     "n": "wm_fl_debris.jpg",
+     "b": 404998,
+     "h": "b6c6a0eeef608409cef9f2029b9d379b4da2d643ee223ff963f7778196f9890c"
+    },
+    "wm_fl_drywall": {
+     "n": "wm_fl_drywall.jpg",
+     "b": 231100,
+     "h": "3913bd04ee93971f15f51400d226b192b52270d6b4438a3ab8637dc46af953b3"
+    }
+   },
+   "title": "Floods & flash floods"
+  },
+  "g-quake": {
+   "v": 1,
+   "file": "g-quake-1.zip",
+   "bytes": 760003,
+   "sha256": "ca7fc5fff79a068f65bd98a4950bd184453978c8646cee0bab40ea2ade7540e7",
+   "files": {
+    "wm_eq_northridge": {
+     "n": "wm_eq_northridge.jpg",
+     "b": 190556,
+     "h": "44d5a39f56d7f80bf7cf4fc212fe2f2014bc0ef3733ffa4ecc2004b688ef3763"
+    },
+    "wm_eq_lstreet": {
+     "n": "wm_eq_lstreet.jpg",
+     "b": 153050,
+     "h": "18d6db3b2d41e8bd8b77ea907182af9703d0fbc235d3fe9002284db368b54a5d"
+    },
+    "wm_eq_tsunamisign": {
+     "n": "wm_eq_tsunamisign.png",
+     "b": 414516,
+     "h": "153ef237749dd19bdde154748b66edf6cfb2912f7fbb4a1d375e8057ce0f646d"
+    }
+   },
+   "title": "Earthquakes & tsunamis"
+  },
+  "g-wildfire": {
+   "v": 1,
+   "file": "g-wildfire-1.zip",
+   "bytes": 1976285,
+   "sha256": "298274edc6be71f23384861cdfe4fa0386fcda2e12304be177975a9d83fc1058",
+   "files": {
+    "wm_wf_fuel": {
+     "n": "wm_wf_fuel.jpg",
+     "b": 217100,
+     "h": "41ef6c6c7f3d2e48888a0b61b67e3e76ec4a34c6d63854570c6c83de032a21c9"
+    },
+    "wm_wf_smoke": {
+     "n": "wm_wf_smoke.png",
+     "b": 1757781,
+     "h": "cba5545721a4939c7ddb1fe5e5f49aa8fe36a734a2c57ab837676ccdee5e0db6"
+    }
+   },
+   "title": "Wildfires & smoke"
+  },
+  "g-heat": {
+   "v": 1,
+   "file": "g-heat-1.zip",
+   "bytes": 114309,
+   "sha256": "2f77a390b8748341824df9730f02f3dc98527a397e34cd922836659d8a1287db",
+   "files": {
+    "wm_heat_risk": {
+     "n": "wm_heat_risk.jpg",
+     "b": 113443,
+     "h": "18b042c7e0fa0ff0accc038403b8161cafd404f1854c9bf2895476eb8f13770d"
+    }
+   },
+   "title": "Extreme heat"
+  },
+  "g-hazmat": {
+   "v": 1,
+   "file": "g-hazmat-1.zip",
+   "bytes": 150328,
+   "sha256": "cd70c766a806de14ee885f525967a6ca19ddc6e97fcd33e5e33ed253f29a521b",
+   "files": {
+    "wm_hazmat_tanker": {
+     "n": "wm_hazmat_tanker.jpg",
+     "b": 40416,
+     "h": "73074984c1abbceb9aa2af426dbfafb336be629a25a3645792fb7ec4b1dec6db"
+    },
+    "wm_hazmat_resp": {
+     "n": "wm_hazmat_resp.jpg",
+     "b": 108443,
+     "h": "c983b208ec8418b59ec1dc1aae6e64ca10f3e41f8034d9d327e9b321001b0440"
+    }
+   },
+   "title": "Chemical, radiation & pandemic"
+  },
+  "g-homefire": {
+   "v": 1,
+   "file": "g-homefire-1.zip",
+   "bytes": 90375,
+   "sha256": "4b27306c2840e722f72efd60f9dc43aa12958798fa8406ba35475deaeff6f1d4",
+   "files": {
+    "wm_homefire_chippan": {
+     "n": "wm_homefire_chippan.jpg",
+     "b": 89551,
+     "h": "fcb468a627649a5a5fde140b61116a06d78237ff310903c5360e2cbbb981bb37"
+    }
+   },
+   "title": "Home fire safety & escape"
   },
   "g-vehicle": {
-   "title": "Vehicle breakdown",
    "v": 2,
    "file": "g-vehicle-2.zip",
    "bytes": 1544461,
@@ -1046,48 +737,104 @@
      "h": "2921522f4820ee31b0bcfbd0f56ee21268ee44c8accfbc2801746d5eb53f2e72"
     }
    },
+   "title": "Vehicle breakdown"
+  },
+  "g-comms": {
+   "title": "Radios & communications",
+   "v": 1,
+   "file": "g-comms-1.zip",
+   "bytes": 1058286,
+   "sha256": "92ac669266e46aa2a78148af9b9180136847056baa505df9a2607ce9ea02d172",
+   "files": {
+    "wm_comms_wr120": {
+     "n": "wm_comms_wr120.jpg",
+     "b": 182005,
+     "h": "073df4f950bd23afb8e996af191d48e309060ba8dae8d222a1da629e5f2d484b"
+    },
+    "wm_comms_crank": {
+     "n": "wm_comms_crank.jpg",
+     "b": 238101,
+     "h": "61cddf6affbc95830bd43ac0cce5974b38f5718c9d39632c2e9fe8a7dea70f42"
+    },
+    "wm_comms_ht": {
+     "n": "wm_comms_ht.jpg",
+     "b": 202990,
+     "h": "e07ca7db23338f3a50913e48edabe6e1f0108bda6368821ca3788d99bc9039e6"
+    },
+    "wm_comms_ant": {
+     "n": "wm_comms_ant.jpg",
+     "b": 202944,
+     "h": "f08843597dc3659511eb6e2a79a2835ede7102a6620a5f1a478cae71e899038e"
+    },
+    "wm_comms_plb": {
+     "n": "wm_comms_plb.jpg",
+     "b": 229527,
+     "h": "f3400765dd22c9afb2bd992a2c7fc9cac5399ca71b33448cdc571db1c8bb7a18"
+    }
+   },
    "credits": {
-    "wm_veh_push": {
-     "by": "The National Guard (Texas National Guard)",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Texas_National_Guard_-_Car_Stuck_in_Snow_Abilene,_Texas_Feb_2021.jpg"
+    "wm_comms_wr120": {
+     "by": "Lg q60.avi",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:A_Midland_WR-120EZ_NOAA_All_Hazards_Weather_radio.jpg"
     },
-    "wm_veh_towncar": {
-     "by": "Nicholas Weiner at English Wikipedia",
-     "lic": "Public domain (author-released)",
+    "wm_comms_crank": {
+     "by": "FEMA Public Affairs Division",
+     "lic": "Public domain (US government work)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Towncar_stuck_in_snow.jpg"
+     "src": "https://commons.wikimedia.org/wiki/File:Emergency_Planning_and_Security_%5E_Severe_Storm_%5E_Tornado_-_Frankfort,_Ky._,_March_28,_2012_--_Make_sure_your_weather_radio_is_properly_set_so_you_will_be_notified_if_severe_weather_-_DPLA_-_8cf5da6b4652900af92c45b198b7fb6a.jpg"
     },
-    "wm_veh_fire": {
-     "by": "VynedJ",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Burning_car_on_Isokaari_20241223.jpg"
-    },
-    "wm_veh_flood": {
-     "by": "Collins, Tudor Washington, 1898-1970, photographer",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Broken_down_car_on_flooded_road_(AM_87663-1).jpg"
-    },
-    "wm_veh_spare": {
-     "by": "Kurt Nordstrom from Ponder, TX, USA",
+    "wm_comms_ht": {
+     "by": "James Case",
      "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Normal_tire,_spare_and_jack.jpg"
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Baofeng_UV-5R+_Plus_(9110572019).jpg"
     },
-    "wm_veh_kit": {
-     "by": "Oregon Department of Transportation",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0",
-     "src": "https://commons.wikimedia.org/wiki/File:EmergencyKit_(51799078467).jpg"
+    "wm_comms_ant": {
+     "by": "Blervis",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Amateur_Radio_Field_day_at_Chino_Hills_State_Park.jpg"
     },
-    "wm_veh_winter": {
-     "by": "OregonDOT",
+    "wm_comms_plb": {
+     "by": "NASA Goddard / Rebecca Roth",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Micro_personal_locator_beacon.jpg"
+    }
+   }
+  },
+  "g-kits": {
+   "title": "Kits & go-bags",
+   "v": 1,
+   "file": "g-kits-1.zip",
+   "bytes": 471499,
+   "sha256": "65b1b96229c25971e124979400c3915996ff2a4c17900e5ad27f72891fa613ca",
+   "files": {
+    "wm_kits_set": {
+     "n": "wm_kits_set.jpg",
+     "b": 261969,
+     "h": "b056510aa314be2b79c6535f45b6040d3f2427c96ee9d3eab7ba16d134d8228f"
+    },
+    "wm_kits_desk": {
+     "n": "wm_kits_desk.jpg",
+     "b": 208286,
+     "h": "913cd8ea7a53a24be436998788dd2ca9da219356ac233db58c7de97f82896d3d"
+    }
+   },
+   "credits": {
+    "wm_kits_set": {
+     "by": "Masahiko OHKUBO",
      "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0",
-     "src": "https://commons.wikimedia.org/wiki/File:Winter_Driving_Media_Event_-_53303481459.jpg"
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:%E9%81%BF%E9%9B%A3%E7%94%A8%E5%93%81%E3%82%BB%E3%83%83%E3%83%88_(8439158672).jpg"
+    },
+    "wm_kits_desk": {
+     "by": "David Pursehouse",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Earthquake_Survival_Kit_(2851285960).jpg"
     }
    }
   }

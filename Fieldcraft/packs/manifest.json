@@ -740,7 +740,6 @@
    "title": "Vehicle breakdown"
   },
   "g-comms": {
-   "title": "Radios & communications",
    "v": 1,
    "file": "g-comms-1.zip",
    "bytes": 1058286,
@@ -772,41 +771,9 @@
      "h": "f3400765dd22c9afb2bd992a2c7fc9cac5399ca71b33448cdc571db1c8bb7a18"
     }
    },
-   "credits": {
-    "wm_comms_wr120": {
-     "by": "Lg q60.avi",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:A_Midland_WR-120EZ_NOAA_All_Hazards_Weather_radio.jpg"
-    },
-    "wm_comms_crank": {
-     "by": "FEMA Public Affairs Division",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Emergency_Planning_and_Security_%5E_Severe_Storm_%5E_Tornado_-_Frankfort,_Ky._,_March_28,_2012_--_Make_sure_your_weather_radio_is_properly_set_so_you_will_be_notified_if_severe_weather_-_DPLA_-_8cf5da6b4652900af92c45b198b7fb6a.jpg"
-    },
-    "wm_comms_ht": {
-     "by": "James Case",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Baofeng_UV-5R+_Plus_(9110572019).jpg"
-    },
-    "wm_comms_ant": {
-     "by": "Blervis",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Amateur_Radio_Field_day_at_Chino_Hills_State_Park.jpg"
-    },
-    "wm_comms_plb": {
-     "by": "NASA Goddard / Rebecca Roth",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Micro_personal_locator_beacon.jpg"
-    }
-   }
+   "title": "Radios & communications"
   },
   "g-kits": {
-   "title": "Kits & go-bags",
    "v": 1,
    "file": "g-kits-1.zip",
    "bytes": 471499,
@@ -823,18 +790,137 @@
      "h": "913cd8ea7a53a24be436998788dd2ca9da219356ac233db58c7de97f82896d3d"
     }
    },
-   "credits": {
-    "wm_kits_set": {
-     "by": "Masahiko OHKUBO",
-     "lic": "CC BY 2.0",
-     "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:%E9%81%BF%E9%9B%A3%E7%94%A8%E5%93%81%E3%82%BB%E3%83%83%E3%83%88_(8439158672).jpg"
+   "title": "Kits & go-bags"
+  },
+  "g-meddepth": {
+   "title": "Medical & trauma (extra)",
+   "v": 1,
+   "file": "g-meddepth-1.zip",
+   "bytes": 2459986,
+   "sha256": "92be07f32bbfa0191ba25b1b30d566df77c721ea1035d9f6500f56119e34ca81",
+   "files": {
+    "wm_med2_tq_army": {
+     "n": "wm_med2_tq_army.jpg",
+     "b": 197918,
+     "h": "15f359128b527c1edd0d523df3ccd993db37f06dad5777ce2d4c7f1380617aed"
     },
-    "wm_kits_desk": {
-     "by": "David Pursehouse",
+    "wm_med2_stb_course": {
+     "n": "wm_med2_stb_course.jpg",
+     "b": 174113,
+     "h": "c47367ac08b0b2f867c18453f9f481e293b8cb4c1eddc5f317aa33ff72787098"
+    },
+    "wm_med2_naloxone": {
+     "n": "wm_med2_naloxone.jpg",
+     "b": 216017,
+     "h": "14fb2b2ff78bd69e880ee1e030623b03a31bfa4e391a8dde6346cfcbaa252d4a"
+    },
+    "wm_med2_sling": {
+     "n": "wm_med2_sling.png",
+     "b": 148537,
+     "h": "d3558f1314e2380f1cd051e96d19f6430eb4b06beb7a830c9d90c3ccd6f0f913"
+    },
+    "wm_med2_hypowrap": {
+     "n": "wm_med2_hypowrap.png",
+     "b": 228068,
+     "h": "06e14453dc58f052b1d6e64dc2bb5ecd1ae920c1ed99b10c07bfea37c3c8c007"
+    },
+    "wm_med2_icerescue": {
+     "n": "wm_med2_icerescue.jpg",
+     "b": 107136,
+     "h": "6530d5e0fa33d5e1e739cfa8335ab89743c926041a1c40a204b0124dedace076"
+    },
+    "wm_med2_heatchart": {
+     "n": "wm_med2_heatchart.png",
+     "b": 502609,
+     "h": "c8c8a606e3868ad50c14ff88c399b91107103dea506b1c2ed5a0f6a0ad07e48c"
+    },
+    "wm_med2_epipen": {
+     "n": "wm_med2_epipen.jpg",
+     "b": 162833,
+     "h": "0cae40a57b52c1b164a3abe36b36ccebbba1da7749e0b9e77cf7c1afba092cb8"
+    },
+    "wm_med2_pitarm": {
+     "n": "wm_med2_pitarm.jpg",
+     "b": 221502,
+     "h": "14b1cbc977f710dcdf51480355f74c817f0ac260da88d9bb413f3d3049b14a08"
+    },
+    "wm_med2_poisonivy": {
+     "n": "wm_med2_poisonivy.jpg",
+     "b": 267244,
+     "h": "a595d3aaacd8e1b98381c882bcfaf3102918fb7ff684d3f66960b7350c3e5b5a"
+    },
+    "wm_med2_triage": {
+     "n": "wm_med2_triage.jpg",
+     "b": 228438,
+     "h": "4a3de2097e10add5595e1b691ea72ef6b103a935d2d43d9c558f46cacfac7d9c"
+    }
+   },
+   "credits": {
+    "wm_med2_tq_army": {
+     "by": "Fred W. Baker III / US Department of Defense",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:US_Army_soldier_demonstrates_the_proper_way_to_use_a_combat_action_tourniquet,_Nov._6,_2008_(081106-D-1852B-012).jpg"
+    },
+    "wm_med2_stb_course": {
+     "by": "Staff Sgt. Juan Paz / US Air Force",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:STOP_THE_BLEED_Course_(8209646).jpg"
+    },
+    "wm_med2_naloxone": {
+     "by": "Government of New Brunswick / Nouveau-Brunswick",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Naxolone_kit.jpg"
+    },
+    "wm_med2_sling": {
+     "by": "Baedr-9439",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
+    },
+    "wm_med2_hypowrap": {
+     "by": "Baedr-9439",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Hypothermia-wrap.png"
+    },
+    "wm_med2_icerescue": {
+     "by": "PO2 John Palmer / US Coast Guard",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Coast_Guard,_Chicago_Fire_Department_conduct_ice_rescue_on_Lake_Michigan_140102-G-ZZ999-729.jpg"
+    },
+    "wm_med2_heatchart": {
+     "by": "National Weather Service, CDC, NIOSH",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Heat-symptoms-2022-final.png"
+    },
+    "wm_med2_epipen": {
+     "by": "Intropin",
+     "lic": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Epi-Pen_(1).JPG"
+    },
+    "wm_med2_pitarm": {
+     "by": "Rwfabc",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Pressure_immobilisation_technique_on_arm.jpg"
+    },
+    "wm_med2_poisonivy": {
+     "by": "Cliff",
      "lic": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Earthquake_Survival_Kit_(2851285960).jpg"
+     "src": "https://commons.wikimedia.org/wiki/File:Poison_Ivy_(Toxicodendron_radicans)_(3565493876).jpg"
+    },
+    "wm_med2_triage": {
+     "by": "Senior Airman Courtney Richardson / US Air Force",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Exercise,_Exercise,_Exercise_DVIDS181589.jpg"
     }
    }
   }

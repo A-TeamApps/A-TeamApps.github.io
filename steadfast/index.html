@@ -14,9 +14,11 @@
     --line: #262a35;
     --ink: #eef1f5;
     --muted: #9aa3b2;
-    --ac: #c83358;
-    --ac-soft: rgba(200, 51, 88, 0.16);
-    --ac-hi: #e85d7f;
+    --ac: #ff7a2e;
+    --ac-hover: #e46f2b;
+    --ac-soft: rgba(255, 122, 46, 0.16);
+    --ac-hi: #ff7a2e;
+    --ac-ink: #0b0d10;
     --bad: #f06565;
     --paper: #0f1116;
     --ff: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -61,10 +63,10 @@
   .nav-links a { color: var(--muted); }
   .nav-links a:hover { color: var(--ink); text-decoration: none; }
   .btn-play-sm {
-    background: var(--ac); color: #fff !important; font-weight: 600;
+    background: var(--ac); color: var(--ac-ink) !important; font-weight: 700;
     padding: 7px 13px; border-radius: 8px; white-space: nowrap;
   }
-  .btn-play-sm:hover { background: #b1294b; }
+  .btn-play-sm:hover { background: var(--ac-hover); }
 
   /* Hero */
   .hero { padding: 34px 0 22px; }
@@ -85,8 +87,8 @@
     padding: 10px 18px; border-radius: 9px; font-weight: 600; font-size: 0.95rem;
     border: 1px solid transparent; cursor: pointer;
   }
-  .btn-pri { background: var(--ac); color: #fff; }
-  .btn-pri:hover { background: #b1294b; text-decoration: none; }
+  .btn-pri { background: var(--ac); color: var(--ac-ink); font-weight: 700; }
+  .btn-pri:hover { background: var(--ac-hover); text-decoration: none; }
   .btn-sec { background: var(--card2); color: var(--ink); border-color: var(--line); }
   .btn-sec:hover { border-color: var(--ac-hi); text-decoration: none; }
   .hero-facts {
@@ -113,7 +115,7 @@
     padding: 7px 12px; border-radius: 8px; font: 600 0.86rem var(--ff); cursor: pointer;
   }
   .pv-tab:hover { color: var(--ink); border-color: #3a4152; }
-  .pv-tab.on { background: var(--ac); color: #fff; border-color: var(--ac); }
+  .pv-tab.on { background: var(--ac); color: var(--ac-ink); border-color: var(--ac); font-weight: 700; }
   .pv-badge { font-size: 0.78rem; color: var(--muted); }
   .pv-panel { padding: 16px; }
   .pv-panel[hidden] { display: none; }
@@ -140,10 +142,10 @@
     padding: 7px 12px; font: 600 0.84rem var(--ff); cursor: pointer;
   }
   .btn-tts:hover { border-color: var(--ac-hi); }
-  .btn-tts[aria-pressed="true"] { background: var(--ac); border-color: var(--ac); }
+  .btn-tts[aria-pressed="true"] { background: var(--ac); color: var(--ac-ink); border-color: var(--ac); }
   .sos-banner {
-    background: rgba(200, 51, 88, 0.14); border-left: 3px solid var(--ac-hi);
-    padding: 8px 11px; border-radius: 6px; font-size: 0.86rem; color: #f3d6de; margin-bottom: 12px;
+    background: rgba(255, 122, 46, 0.14); border-left: 3px solid var(--ac-hi);
+    padding: 8px 11px; border-radius: 6px; font-size: 0.86rem; color: #ffe3d1; margin-bottom: 12px;
   }
   .sos-steps { margin: 0; padding-left: 22px; }
   .sos-steps li { margin: 9px 0; font-size: 1.03rem; line-height: 1.48; color: #f8fafc; }
@@ -201,7 +203,7 @@
   .dg-chip small { font-size: 0.72rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
   .dg-chip:hover { border-color: #464e62; }
   .dg-chip.on { background: var(--ac-soft); border-color: var(--ac-hi); color: #fff; }
-  .dg-chip.on small { color: #f6b9c8; }
+  .dg-chip.on small { color: #ffd1b3; }
 
   /* Built-in SVG diagram styling (matches Steadfast dark mode) */
   .dgw {
@@ -312,7 +314,7 @@
   <section class="hero">
     <div class="eyebrow">A-Team Apps · Offline-First Android Reference</div>
     <h1>Offline emergency, first-aid, and field reference for Android</h1>
-    <p class="lead">Built by an Eagle Scout and his two Life Scout sons. Everything core works in airplane mode, cites primary official agencies (AHA, Red Cross, Stop the Bleed, FEMA, CDC, NWS, NHS, Wilderness Medical Society), and ships with zero ads, zero accounts, and zero telemetry.</p>
+    <p class="lead">Built by an Eagle Scout and his two sons, both current Life Scouts working toward their Eagle Scout rank. Everything core works in airplane mode, cites primary official agencies (AHA, Red Cross, Stop the Bleed, FEMA, CDC, NWS, NHS, Wilderness Medical Society), and ships with zero ads, zero accounts, and zero telemetry.</p>
     <div class="hero-actions">
       <a class="btn-pri" href="#preview">Try live browser preview</a>
       <a class="btn-sec" href="https://play.google.com/store/apps/details?id=com.fieldcraft.app" target="_blank" rel="noopener">Install on Google Play (Android)</a>

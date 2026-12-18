@@ -793,7 +793,6 @@
    "title": "Kits & go-bags"
   },
   "g-meddepth": {
-   "title": "Medical & trauma (extra)",
    "v": 1,
    "file": "g-meddepth-1.zip",
    "bytes": 2459986,
@@ -855,72 +854,126 @@
      "h": "4a3de2097e10add5595e1b691ea72ef6b103a935d2d43d9c558f46cacfac7d9c"
     }
    },
+   "title": "Medical & trauma (extra)"
+  },
+  "g-homedepth": {
+   "title": "Home & long-term (extra)",
+   "v": 1,
+   "file": "g-homedepth-1.zip",
+   "bytes": 2279752,
+   "sha256": "9911d88cdf07bc064ef91056e5acf9bf99f8228d75bc8c3cb204a042c86542ca",
+   "files": {
+    "wm_home2_tippytap": {
+     "n": "wm_home2_tippytap.jpg",
+     "b": 54470,
+     "h": "465c9a58066bcdf53ca7debbeb04ff0622f53aeabfc209d9666bf37a733ff954"
+    },
+    "wm_home2_drytoilet": {
+     "n": "wm_home2_drytoilet.jpg",
+     "b": 83953,
+     "h": "e6116fbbf688be9f32564803aaf305886344def9d1b896e513ee07207ee38a9f"
+    },
+    "wm_home2_raisedbed": {
+     "n": "wm_home2_raisedbed.jpg",
+     "b": 353008,
+     "h": "a264db971038bec4615a03347fc169ac433bb352227a7a5793bf54b5cba6a998"
+    },
+    "wm_home2_chickens": {
+     "n": "wm_home2_chickens.jpg",
+     "b": 302577,
+     "h": "0fecdab6d72f0a3724907c69ac5687163633d50df46599404237f9aa19ac61c8"
+    },
+    "wm_home2_drybeans": {
+     "n": "wm_home2_drybeans.jpg",
+     "b": 159185,
+     "h": "9c98c0105dfc8f0992d14c8e55ef882e947c9493a0e2b1ed1854ed2a78e6b3cf"
+    },
+    "wm_home2_canner": {
+     "n": "wm_home2_canner.jpg",
+     "b": 177360,
+     "h": "36335bcd524bd984c2e22a3a51e363a938c5ca6676fadfe42f0ffd86a3ea2b18"
+    },
+    "wm_home2_dehydrator": {
+     "n": "wm_home2_dehydrator.jpg",
+     "b": 270756,
+     "h": "3d019032387f57558910498ec2c74998589681ea9da52a97be0cefdee0923d5a"
+    },
+    "wm_home2_ferment": {
+     "n": "wm_home2_ferment.jpg",
+     "b": 197698,
+     "h": "194bb6793bfd7409f7489f11d0877ebf99ea30f1d53c56af1736bccd7b84ba4d"
+    },
+    "wm_home2_solar": {
+     "n": "wm_home2_solar.jpg",
+     "b": 472583,
+     "h": "a5b4ce04ed708189fa5bd5911fd4cc2a1865454ab45e6dc43a0cea6dd50f7cf2"
+    },
+    "wm_home2_cert": {
+     "n": "wm_home2_cert.jpg",
+     "b": 203325,
+     "h": "ce44af9e282eb42ee29bd57f53db3ae9e2a4c43108d64c5dac77ffbc14c735f6"
+    }
+   },
    "credits": {
-    "wm_med2_tq_army": {
-     "by": "Fred W. Baker III / US Department of Defense",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:US_Army_soldier_demonstrates_the_proper_way_to_use_a_combat_action_tourniquet,_Nov._6,_2008_(081106-D-1852B-012).jpg"
-    },
-    "wm_med2_stb_course": {
-     "by": "Staff Sgt. Juan Paz / US Air Force",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:STOP_THE_BLEED_Course_(8209646).jpg"
-    },
-    "wm_med2_naloxone": {
-     "by": "Government of New Brunswick / Nouveau-Brunswick",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Naxolone_kit.jpg"
-    },
-    "wm_med2_sling": {
-     "by": "Baedr-9439",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Sling-and-swathe.svg"
-    },
-    "wm_med2_hypowrap": {
-     "by": "Baedr-9439",
-     "lic": "CC0 1.0",
-     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Hypothermia-wrap.png"
-    },
-    "wm_med2_icerescue": {
-     "by": "PO2 John Palmer / US Coast Guard",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Coast_Guard,_Chicago_Fire_Department_conduct_ice_rescue_on_Lake_Michigan_140102-G-ZZ999-729.jpg"
-    },
-    "wm_med2_heatchart": {
-     "by": "National Weather Service, CDC, NIOSH",
-     "lic": "Public domain (US government work)",
-     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Heat-symptoms-2022-final.png"
-    },
-    "wm_med2_epipen": {
-     "by": "Intropin",
-     "lic": "CC BY 3.0",
-     "lu": "https://creativecommons.org/licenses/by/3.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Epi-Pen_(1).JPG"
-    },
-    "wm_med2_pitarm": {
-     "by": "Rwfabc",
-     "lic": "CC BY 4.0",
-     "lu": "https://creativecommons.org/licenses/by/4.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Pressure_immobilisation_technique_on_arm.jpg"
-    },
-    "wm_med2_poisonivy": {
-     "by": "Cliff",
+    "wm_home2_tippytap": {
+     "by": "SuSanA Secretariat",
      "lic": "CC BY 2.0",
      "lu": "https://creativecommons.org/licenses/by/2.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Poison_Ivy_(Toxicodendron_radicans)_(3565493876).jpg"
+     "src": "https://commons.wikimedia.org/wiki/File:Tippy_tap_with_soap_for_hand-washing_(Tanzania)_(5601466470).jpg"
     },
-    "wm_med2_triage": {
-     "by": "Senior Airman Courtney Richardson / US Air Force",
+    "wm_home2_drytoilet": {
+     "by": "SuSanA Secretariat",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:No-flush_urine_diverting_composting_toilet_(3213198302).jpg"
+    },
+    "wm_home2_raisedbed": {
+     "by": "Bart Everson from New Orleans, Louisiana, USA",
+     "lic": "CC BY 2.0",
+     "lu": "https://creativecommons.org/licenses/by/2.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:2010_WiseWords_community_garden_NewOrleans_4855100893.jpg"
+    },
+    "wm_home2_chickens": {
+     "by": "USDAgov",
      "lic": "Public domain (US government work)",
      "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
-     "src": "https://commons.wikimedia.org/wiki/File:Exercise,_Exercise,_Exercise_DVIDS181589.jpg"
+     "src": "https://commons.wikimedia.org/wiki/File:Nick%27s_Organic_Farm_(20130712-AMS-LSC-0717).jpg"
+    },
+    "wm_home2_drybeans": {
+     "by": "Tracey Slotta / USDA-NRCS PLANTS Database",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Phaseolusacutifolius.jpg"
+    },
+    "wm_home2_canner": {
+     "by": "Nutrition, Food Safety & Health",
+     "lic": "CC0 1.0",
+     "lu": "https://creativecommons.org/publicdomain/zero/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Pressure_canner_and_canning_jars.jpg"
+    },
+    "wm_home2_dehydrator": {
+     "by": "Forest and Kim Starr",
+     "lic": "CC BY 3.0",
+     "lu": "https://creativecommons.org/licenses/by/3.0/us/deed.en/",
+     "src": "https://commons.wikimedia.org/wiki/File:Starr-140428-4328-Prunus_persica_var_persica-Flordaprince_slices_in_dehydrator_trays-Hawea_Pl_Olinda-Maui_(25241928095).jpg"
+    },
+    "wm_home2_ferment": {
+     "by": "Shisma",
+     "lic": "CC BY 4.0",
+     "lu": "https://creativecommons.org/licenses/by/4.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:Kimchi_in_jar.jpg"
+    },
+    "wm_home2_solar": {
+     "by": "U.S. Army CERDEC",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:REPPS_(8119544000).jpg"
+    },
+    "wm_home2_cert": {
+     "by": "Jocelyn Augustino / FEMA",
+     "lic": "Public domain (US government work)",
+     "lu": "https://creativecommons.org/publicdomain/mark/1.0/",
+     "src": "https://commons.wikimedia.org/wiki/File:FEMA_-_7756_-_Photograph_by_Jocelyn_Augustino_taken_on_03-10-2003_in_Maryland.jpg"
     }
    }
   }

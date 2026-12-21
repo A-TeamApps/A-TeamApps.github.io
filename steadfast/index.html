@@ -312,17 +312,17 @@
 
 <main id="top" class="wrap">
   <section class="hero">
-    <div class="eyebrow">A-Team Apps · Offline-First Android Reference</div>
+    <div class="eyebrow">A-Team Apps · v1.17.0 · Offline-First Android Reference</div>
     <h1>Offline emergency, first-aid, and field reference for Android</h1>
-    <p class="lead">Built by an Eagle Scout and his two sons, both current Life Scouts working toward their Eagle Scout rank. Everything core works in airplane mode, cites primary official agencies (AHA, Red Cross, Stop the Bleed, FEMA, CDC, NWS, NHS, Wilderness Medical Society), and ships with zero ads, zero accounts, and zero telemetry.</p>
+    <p class="lead">Built by an Eagle Scout and his two sons, both current Life Scouts working toward their Eagle Scout rank. All 42 guides (376 deeper pages) work in airplane mode, cite 450 primary official sources (AHA, Red Cross, Stop the Bleed, FEMA, CDC, NWS, NHS, Wilderness Medical Society), and ship with zero AI, zero ads, zero accounts, and zero telemetry.</p>
     <div class="hero-actions">
       <a class="btn-pri" href="#preview">Try live browser preview</a>
       <a class="btn-sec" href="https://play.google.com/store/apps/details?id=com.fieldcraft.app" target="_blank" rel="noopener">Install on Google Play (Android)</a>
     </div>
     <div class="hero-facts">
-      <span>~26 MB APK · vanilla JS + Java WebView</span>
-      <span>Pure-JS offline Kiwix ZIM reader</span>
-      <span>96 geometry-tested inline SVGs</span>
+      <span>21 MB APK · vanilla JS + Java WebView</span>
+      <span>42 complete guides · 118 diagrams · 450 sources</span>
+      <span>Offline topo maps + 27,600+ searchable places</span>
       <span>7-day free trial · $6.99 once · no subscription</span>
     </div>
   </section>
@@ -331,10 +331,10 @@
     <div class="pv-shell">
       <div class="pv-bar">
         <div class="pv-tabs" role="tablist">
-          <button type="button" class="pv-tab on" role="tab" aria-selected="true" data-tab="sos">Emergency cards (20)</button>
+          <button type="button" class="pv-tab on" role="tab" aria-selected="true" data-tab="sos">Emergency cards (22)</button>
           <button type="button" class="pv-tab" role="tab" aria-selected="false" data-tab="water">Bleach water calculator</button>
-          <button type="button" class="pv-tab" role="tab" aria-selected="false" data-tab="diagrams">Offline SVG diagrams (12)</button>
-          <button type="button" class="pv-tab" role="tab" aria-selected="false" data-tab="guides">Sample guides &amp; sources (4)</button>
+          <button type="button" class="pv-tab" role="tab" aria-selected="false" data-tab="diagrams">Offline SVG diagrams (16)</button>
+          <button type="button" class="pv-tab" role="tab" aria-selected="false" data-tab="guides">Sample guides &amp; sources (6)</button>
         </div>
         <div class="pv-badge">No sign-up · runs locally in your browser</div>
       </div>
@@ -404,7 +404,7 @@
 
   <section id="screenshots" class="blk">
     <h2>Inside the Android app</h2>
-    <p class="sub">AMOLED black mode, dark/light themes, High Contrast accessibility toggle, and everything stored locally on device or SD card. The full Android app adds 40+ guides, Field ID, offline maps &amp; compass, Kits &amp; Preparedness planner, Lock-Screen Medical ID, and a Kiwix ZIM encyclopedia reader.</p>
+    <p class="sub">Ember dark (matching the app icon), deep Garnet, AMOLED true-black themes, High Contrast mode, and a translucent five-tab bottom bar—with everything stored locally on device or SD card. The full Android app ships with all 42 complete guides (376 deeper pages), 163 offline Field ID species, offline topo maps &amp; hiking navigation, Kits &amp; Preparedness planner, Lock-Screen Medical ID, and a Kiwix ZIM encyclopedia reader.</p>
     <div class="shots">
       <figure class="shot"><img src="img/01-emergency.jpg" alt="Emergency quick cards screen" loading="lazy"><figcaption>Emergency quick cards</figcaption></figure>
       <figure class="shot"><img src="img/05-medical-id.jpg" alt="Lock-screen Medical ID screen" loading="lazy"><figcaption>Lock-screen Medical ID</figcaption></figure>
@@ -418,28 +418,28 @@
     <p class="sub">Designed to stay small, predictable, and readable when the grid is down and the battery is at 8%.</p>
     <div class="tech-grid">
       <div class="tech-card">
-        <h3>Zero frameworks, ~26 MB APK</h3>
-        <p>Vanilla HTML, CSS, and JS bundled inside a thin Java Android WebView shell (targets API 36, runs on API 26+). Strict CSP (<code>script-src 'self'</code>), zero ad SDKs, zero analytics, and zero background network traffic.</p>
+        <h3>Zero frameworks, 21 MB APK</h3>
+        <p>Vanilla HTML, CSS, and JS bundled inside a thin Java Android WebView shell (targets API 36, runs on API 26+). Strict CSP (<code>script-src 'self'</code>), zero AI, zero ad SDKs, zero analytics, and zero background network traffic.</p>
+      </div>
+      <div class="tech-card">
+        <h3>Offline topo maps &amp; navigation</h3>
+        <p>Download multi-layer maps (USGS Topo, Imagery, Rivers &amp; Water) in a persisted queue, search <strong>27,600+ cities, US towns &amp; peaks</strong> offline, record GPX/KML tracks with elevation profiles &amp; Naismith hike times, drop categorized waypoints &amp; rally pins, measure distance/area, backtrack, and use spoken voice guidance.</p>
       </div>
       <div class="tech-card">
         <h3>Pure-JS Kiwix ZIM reader</h3>
         <p>Reads local <code>.zim</code> archives (such as Wikipedia or WikiMed Mini, 340k+ articles) directly on device or external SD card via Android SAF, using bundled Zstd and XZ decompression with zero cloud proxy.</p>
       </div>
       <div class="tech-card">
-        <h3>Geometry-tested SVG figures</h3>
-        <p>96 built-in instructional diagrams are hand-coded inline SVGs. A Node test suite parses every path and text bounding box on each build to catch label clipping and line collisions before shipping.</p>
+        <h3>118 geometry-tested diagrams</h3>
+        <p>All 42 guides (376 deeper pages across Basics, Field skills, and Advanced) include 118 built-in diagrams. A Node test suite parses SVG paths and text bounding boxes on every build to catch label clipping and line overlaps automatically.</p>
       </div>
       <div class="tech-card">
-        <h3>Verified math &amp; primary sources</h3>
-        <p>Chlorine water disinfection math is unit-tested across 0.5–10,000 L against CDC, EPA, NSW Health, and US Army TC 4-02.3 tables. Optional photo packs are hosted separately with SHA-256 checks and commercial-safe PD/CC0/CC BY credits.</p>
+        <h3>Verified math &amp; 450 official sources</h3>
+        <p>Chlorine water disinfection math is unit-tested across 0.5–10,000 L against CDC, EPA, NSW Health, and US Army TC 4-02.3 tables. Optional photo packs are hosted separately with SHA-256 verification and commercial-safe PD/CC0/CC BY credits.</p>
       </div>
       <div class="tech-card">
-        <h3>Android lock-screen Medical ID</h3>
-        <p>Home/lock-screen widget, optional silent lock-screen card, and a read-only <code>showWhenLocked</code> viewer so first responders can read allergies, meds, and ICE contacts without unlocking your phone.</p>
-      </div>
-      <div class="tech-card">
-        <h3>Offline speech &amp; accessibility</h3>
-        <p>Emergency cards include offline Android Text-to-Speech ("Read steps aloud"), High Contrast mode, AMOLED black mode, screen-reader labels, and a simplified Kids emergency card with drawings.</p>
+        <h3>Lock-screen Medical ID &amp; privacy</h3>
+        <p>Home/lock-screen widget, optional silent lock-screen card, and a read-only <code>showWhenLocked</code> viewer so responders can read allergies, meds, and ICE contacts without unlocking. Medical ID stays excluded from backups by default (opt-in toggle).</p>
       </div>
     </div>
   </section>
@@ -457,7 +457,7 @@
 
 <footer class="site-foot">
   <div class="wrap">
-    <div><strong>Safety notice:</strong> Steadfast is an educational and preparedness reference adapted from public official sources—not medical advice. Always call your local emergency number (911, 112, 999, 000, 111) first and follow dispatcher or responder instructions. Our 58-section Medical expansion is currently undergoing volunteer clinician review.</div>
+    <div><strong>Safety notice:</strong> Steadfast is an educational and preparedness reference adapted from 450 public official sources—not medical advice. Always call your local emergency number (911, 112, 999, 000, 111) first and follow dispatcher or responder instructions. The Medical section is currently undergoing volunteer clinician review.</div>
     <div class="foot-row">
       <span>A-Team Apps · Independent project (not affiliated with Scouting America or cited agencies)</span>
       <span><a href="../Fieldcraft/privacy.html">Privacy policy</a> · <a href="../Fieldcraft/terms.html">Terms</a> · <a href="../">A-Team Apps home</a></span>

@@ -1,0 +1,53 @@
+{
+  "v": 1,
+  "manifestUrl": "https://a-teamapps.github.io/Fieldcraft/routing/routing-manifest-1.json",
+  "generated": "2026-12-24",
+  "source": "OpenStreetMap contributors (ODbL) via BRouter segments4",
+  "tiles": {
+    "W80_N30": {
+      "id": "W80_N30",
+      "file": "W80_N30.rd5",
+      "label": "Southeast Coast \u00b7 SC / NC (30\u00b0N\u201335\u00b0N, 80\u00b0W\u201375\u00b0W)",
+      "bounds": [
+        30,
+        -80,
+        35,
+        -75
+      ],
+      "v": 1,
+      "bytes": 8666145,
+      "sha256": "f355c4295410a953a7663a895073b57572ae17128712c14c382fc46ab2a14cc0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W80_N30.rd5"
+    },
+    "W85_N30": {
+      "id": "W85_N30",
+      "file": "W85_N30.rd5",
+      "label": "Southeast US \u00b7 GA / FL / SC / AL (30\u00b0N\u201335\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        30,
+        -85,
+        35,
+        -80
+      ],
+      "v": 1,
+      "bytes": 70187278,
+      "sha256": "bb4fc44bf21320adb76c766efbe10cc12ea48d4a068b164a29ee4032edcc0599",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N30.rd5"
+    },
+    "W85_N35": {
+      "id": "W85_N35",
+      "file": "W85_N35.rd5",
+      "label": "Appalachians & Ohio Valley \u00b7 NC / TN / KY / VA / WV / OH (35\u00b0N\u201340\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        35,
+        -85,
+        40,
+        -80
+      ],
+      "v": 1,
+      "bytes": 101860566,
+      "sha256": "3c396ba092bb425173231b521cad6836341051e0b57e1cd989387cfddf1517b9",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N35.rd5"
+    }
+  }
+}

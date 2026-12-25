@@ -1,0 +1,1448 @@
+{
+  "v": 2,
+  "manifestUrl": "https://a-teamapps.github.io/Fieldcraft/routing/routing-manifest-2.json",
+  "generated": "2026-12-24",
+  "source": "OpenStreetMap contributors (ODbL) via BRouter segments4",
+  "tiles": {
+    "E170_N50": {
+      "id": "E170_N50",
+      "file": "E170_N50.rd5",
+      "region": "Alaska",
+      "label": "Attu / Near Islands (50\u00b0N\u201355\u00b0N, 170\u00b0E\u2013175\u00b0E)",
+      "bounds": [
+        50,
+        170,
+        55,
+        175
+      ],
+      "v": 1,
+      "bytes": 36241,
+      "sha256": "518e7af73ca375562d366e05213e70dce27a013f112187a206cc4652f31f13ee",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/E170_N50.rd5"
+    },
+    "E175_N50": {
+      "id": "E175_N50",
+      "file": "E175_N50.rd5",
+      "region": "Alaska",
+      "label": "Amchitka / Rat Islands (50\u00b0N\u201355\u00b0N, 175\u00b0E\u2013180\u00b0E)",
+      "bounds": [
+        50,
+        175,
+        55,
+        180
+      ],
+      "v": 1,
+      "bytes": 51478,
+      "sha256": "ed4995b5bceb4d17ab0493d3752742ec1daef7e462525a99b33bfa5029d3655a",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/E175_N50.rd5"
+    },
+    "W100_N25": {
+      "id": "W100_N25",
+      "file": "W100_N25.rd5",
+      "region": "South Central",
+      "label": "South TX / San Antonio / Rio Grande (25\u00b0N\u201330\u00b0N, 100\u00b0W\u201395\u00b0W)",
+      "bounds": [
+        25,
+        -100,
+        30,
+        -95
+      ],
+      "v": 1,
+      "bytes": 35474492,
+      "sha256": "ec0d794786d582553e95d4565112bbc63604bd62e90c144809469eedb6be65d2",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W100_N25.rd5"
+    },
+    "W100_N30": {
+      "id": "W100_N30",
+      "file": "W100_N30.rd5",
+      "region": "South Central",
+      "label": "Central TX / Austin / Dallas / OK (30\u00b0N\u201335\u00b0N, 100\u00b0W\u201395\u00b0W)",
+      "bounds": [
+        30,
+        -100,
+        35,
+        -95
+      ],
+      "v": 1,
+      "bytes": 64804965,
+      "sha256": "dd140c0366c95c94d5e43f4617df257fb3e0e4c04ccfd0b89c5ee7b24da1d42b",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W100_N30.rd5"
+    },
+    "W100_N35": {
+      "id": "W100_N35",
+      "file": "W100_N35.rd5",
+      "region": "South Central",
+      "label": "OK / KS / TX Panhandle (35\u00b0N\u201340\u00b0N, 100\u00b0W\u201395\u00b0W)",
+      "bounds": [
+        35,
+        -100,
+        40,
+        -95
+      ],
+      "v": 1,
+      "bytes": 33215185,
+      "sha256": "3e27eb63ec61c07ea3778d3f9bcf1642bfd9a76a00aa023a9fd0a352f711b431",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W100_N35.rd5"
+    },
+    "W100_N40": {
+      "id": "W100_N40",
+      "file": "W100_N40.rd5",
+      "region": "Midwest",
+      "label": "IA / MN / NE / SD / KS / MO (40\u00b0N\u201345\u00b0N, 100\u00b0W\u201395\u00b0W)",
+      "bounds": [
+        40,
+        -100,
+        45,
+        -95
+      ],
+      "v": 1,
+      "bytes": 22289726,
+      "sha256": "0ed2e4d0258dfc33307de0d214bf0806f50c9f98d6e3182b09a6458bd0d91416",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W100_N40.rd5"
+    },
+    "W100_N45": {
+      "id": "W100_N45",
+      "file": "W100_N45.rd5",
+      "region": "Midwest",
+      "label": "Western MN / ND / SD (45\u00b0N\u201350\u00b0N, 100\u00b0W\u201395\u00b0W)",
+      "bounds": [
+        45,
+        -100,
+        50,
+        -95
+      ],
+      "v": 1,
+      "bytes": 15348733,
+      "sha256": "a6df2741f17a947af64b9d5c9a6b15db9c25ebdeda982ae4c62a27413f82686c",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W100_N45.rd5"
+    },
+    "W105_N25": {
+      "id": "W105_N25",
+      "file": "W105_N25.rd5",
+      "region": "South Central",
+      "label": "West TX / Big Bend (25\u00b0N\u201330\u00b0N, 105\u00b0W\u2013100\u00b0W)",
+      "bounds": [
+        25,
+        -105,
+        30,
+        -100
+      ],
+      "v": 1,
+      "bytes": 11587937,
+      "sha256": "805cf8b8eaf15392ede0bb0e983cbbe028a3acd2091d5fd4e9c45bb2b94ff9be",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W105_N25.rd5"
+    },
+    "W105_N30": {
+      "id": "W105_N30",
+      "file": "W105_N30.rd5",
+      "region": "South Central",
+      "label": "West TX / Southern NM / El Paso (30\u00b0N\u201335\u00b0N, 105\u00b0W\u2013100\u00b0W)",
+      "bounds": [
+        30,
+        -105,
+        35,
+        -100
+      ],
+      "v": 1,
+      "bytes": 19778037,
+      "sha256": "61de8f5fb0592641e7a9c48941d846afd270450c50cf68e670c04b3809c63094",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W105_N30.rd5"
+    },
+    "W105_N35": {
+      "id": "W105_N35",
+      "file": "W105_N35.rd5",
+      "region": "Rockies & Plains",
+      "label": "CO / NM / KS / OK / TX Panhandle (35\u00b0N\u201340\u00b0N, 105\u00b0W\u2013100\u00b0W)",
+      "bounds": [
+        35,
+        -105,
+        40,
+        -100
+      ],
+      "v": 1,
+      "bytes": 22033696,
+      "sha256": "030490a1bfb18a09d623b169fb126a4eb2620d2a7d442b60ee5a9b9ba75a66aa",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W105_N35.rd5"
+    },
+    "W105_N40": {
+      "id": "W105_N40",
+      "file": "W105_N40.rd5",
+      "region": "Rockies & Plains",
+      "label": "NE / SD / WY / Northern CO (40\u00b0N\u201345\u00b0N, 105\u00b0W\u2013100\u00b0W)",
+      "bounds": [
+        40,
+        -105,
+        45,
+        -100
+      ],
+      "v": 1,
+      "bytes": 13723076,
+      "sha256": "5fc9597f7461a08c8893b9b790785373f7c60a804735b554ddc97359a76f30f3",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W105_N40.rd5"
+    },
+    "W105_N45": {
+      "id": "W105_N45",
+      "file": "W105_N45.rd5",
+      "region": "Midwest",
+      "label": "Western ND / SD / Eastern MT (45\u00b0N\u201350\u00b0N, 105\u00b0W\u2013100\u00b0W)",
+      "bounds": [
+        45,
+        -105,
+        50,
+        -100
+      ],
+      "v": 1,
+      "bytes": 12409051,
+      "sha256": "c414ef8a5c6f8b61a62ffc78d6a076a7cb9b61898d1e3fff045d1391552fb052",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W105_N45.rd5"
+    },
+    "W110_N30": {
+      "id": "W110_N30",
+      "file": "W110_N30.rd5",
+      "region": "Rockies & Plains",
+      "label": "Southern NM / SE AZ / Tucson (30\u00b0N\u201335\u00b0N, 110\u00b0W\u2013105\u00b0W)",
+      "bounds": [
+        30,
+        -110,
+        35,
+        -105
+      ],
+      "v": 1,
+      "bytes": 16018851,
+      "sha256": "0231497b692a8229035381ef18a1b3e076edbc4195bc609b5020c33513366dff",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W110_N30.rd5"
+    },
+    "W110_N35": {
+      "id": "W110_N35",
+      "file": "W110_N35.rd5",
+      "region": "Rockies & Plains",
+      "label": "Four Corners \u00b7 CO / NM / UT / AZ (35\u00b0N\u201340\u00b0N, 110\u00b0W\u2013105\u00b0W)",
+      "bounds": [
+        35,
+        -110,
+        40,
+        -105
+      ],
+      "v": 1,
+      "bytes": 37007993,
+      "sha256": "6b20080d6db3628ae40235abfb69f842989cd6abe2cc16a3965078e333f58c30",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W110_N35.rd5"
+    },
+    "W110_N40": {
+      "id": "W110_N40",
+      "file": "W110_N40.rd5",
+      "region": "Rockies & Plains",
+      "label": "WY / CO / UT / MT \u00b7 Yellowstone (40\u00b0N\u201345\u00b0N, 110\u00b0W\u2013105\u00b0W)",
+      "bounds": [
+        40,
+        -110,
+        45,
+        -105
+      ],
+      "v": 1,
+      "bytes": 20858100,
+      "sha256": "7a1bdbb151e77c147accf27fecac85548589750947ab9b305ab82a2b18f40802",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W110_N40.rd5"
+    },
+    "W110_N45": {
+      "id": "W110_N45",
+      "file": "W110_N45.rd5",
+      "region": "Rockies & Plains",
+      "label": "Central MT / Northern WY (45\u00b0N\u201350\u00b0N, 110\u00b0W\u2013105\u00b0W)",
+      "bounds": [
+        45,
+        -110,
+        50,
+        -105
+      ],
+      "v": 1,
+      "bytes": 7410373,
+      "sha256": "7ddbd8120936e206915010bf9bcb17f58f88532775ce42526ff3d11e30bc05b0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W110_N45.rd5"
+    },
+    "W115_N30": {
+      "id": "W115_N30",
+      "file": "W115_N30.rd5",
+      "region": "Rockies & Plains",
+      "label": "AZ / SE CA \u00b7 Phoenix / Yuma (30\u00b0N\u201335\u00b0N, 115\u00b0W\u2013110\u00b0W)",
+      "bounds": [
+        30,
+        -115,
+        35,
+        -110
+      ],
+      "v": 1,
+      "bytes": 33552751,
+      "sha256": "03a436d83bde07af03198175c033c65122114ee16d393c56a3c37fe0790ee877",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W115_N30.rd5"
+    },
+    "W115_N35": {
+      "id": "W115_N35",
+      "file": "W115_N35.rd5",
+      "region": "Rockies & Plains",
+      "label": "UT / AZ / NV \u00b7 Grand Canyon / Las Vegas (35\u00b0N\u201340\u00b0N, 115\u00b0W\u2013110\u00b0W)",
+      "bounds": [
+        35,
+        -115,
+        40,
+        -110
+      ],
+      "v": 1,
+      "bytes": 17446209,
+      "sha256": "1c5bce450beeb1aa8c2bab8c41d777eec9eec684e201f33458648068f80e5d5c",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W115_N35.rd5"
+    },
+    "W115_N40": {
+      "id": "W115_N40",
+      "file": "W115_N40.rd5",
+      "region": "Rockies & Plains",
+      "label": "UT / ID / WY / NV / MT \u00b7 Salt Lake (40\u00b0N\u201345\u00b0N, 115\u00b0W\u2013110\u00b0W)",
+      "bounds": [
+        40,
+        -115,
+        45,
+        -110
+      ],
+      "v": 1,
+      "bytes": 31600363,
+      "sha256": "c29a02ecfce312d1ac9e22dafabba5e37d5f48b300d13e1d642d99b858ccb2e6",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W115_N40.rd5"
+    },
+    "W115_N45": {
+      "id": "W115_N45",
+      "file": "W115_N45.rd5",
+      "region": "Rockies & Plains",
+      "label": "Western MT / Northern ID \u00b7 Glacier NP (45\u00b0N\u201350\u00b0N, 115\u00b0W\u2013110\u00b0W)",
+      "bounds": [
+        45,
+        -115,
+        50,
+        -110
+      ],
+      "v": 1,
+      "bytes": 16942344,
+      "sha256": "d9e79bfd7c1e92f1e31d37e9a404dbbd1629ac2dbb1d979c7650f62faa82a593",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W115_N45.rd5"
+    },
+    "W120_N30": {
+      "id": "W120_N30",
+      "file": "W120_N30.rd5",
+      "region": "West Coast & Southwest",
+      "label": "Southern CA \u00b7 Los Angeles / San Diego (30\u00b0N\u201335\u00b0N, 120\u00b0W\u2013115\u00b0W)",
+      "bounds": [
+        30,
+        -120,
+        35,
+        -115
+      ],
+      "v": 1,
+      "bytes": 53594109,
+      "sha256": "cc29e5be592fe67871aabdab073ad7afe60b5b3ac63da0ff8a00bf42becdc1ad",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W120_N30.rd5"
+    },
+    "W120_N35": {
+      "id": "W120_N35",
+      "file": "W120_N35.rd5",
+      "region": "West Coast & Southwest",
+      "label": "NV / Eastern & Central CA \u00b7 Yosemite / Tahoe (35\u00b0N\u201340\u00b0N, 120\u00b0W\u2013115\u00b0W)",
+      "bounds": [
+        35,
+        -120,
+        40,
+        -115
+      ],
+      "v": 1,
+      "bytes": 31254227,
+      "sha256": "05b1f6986226e4aa3845f13ec0e2d1e4c0255b4ffabe293047fdf303f477cb43",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W120_N35.rd5"
+    },
+    "W120_N40": {
+      "id": "W120_N40",
+      "file": "W120_N40.rd5",
+      "region": "West Coast & Southwest",
+      "label": "ID / NV / OR / NE CA (40\u00b0N\u201345\u00b0N, 120\u00b0W\u2013115\u00b0W)",
+      "bounds": [
+        40,
+        -120,
+        45,
+        -115
+      ],
+      "v": 1,
+      "bytes": 21509438,
+      "sha256": "44dc1901aeeb6e08037fd5454a6558eaa15ffbde4d04306f2576d1960dbb2560",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W120_N40.rd5"
+    },
+    "W120_N45": {
+      "id": "W120_N45",
+      "file": "W120_N45.rd5",
+      "region": "West Coast & Southwest",
+      "label": "Northern ID / Eastern WA / NE OR (45\u00b0N\u201350\u00b0N, 120\u00b0W\u2013115\u00b0W)",
+      "bounds": [
+        45,
+        -120,
+        50,
+        -115
+      ],
+      "v": 1,
+      "bytes": 28861270,
+      "sha256": "c6b286ce764d0c4b18f881ff2102f2e35a78f51c18ada4570a6d3281c8fd58d9",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W120_N45.rd5"
+    },
+    "W125_N30": {
+      "id": "W125_N30",
+      "file": "W125_N30.rd5",
+      "region": "West Coast & Southwest",
+      "label": "CA Central Coast \u00b7 Big Sur / Point Conception (30\u00b0N\u201335\u00b0N, 125\u00b0W\u2013120\u00b0W)",
+      "bounds": [
+        30,
+        -125,
+        35,
+        -120
+      ],
+      "v": 1,
+      "bytes": 1040074,
+      "sha256": "94360d02b8d24d5c95ce8b615daa34ce37440baae662324c7edcd1cf2d85dc33",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W125_N30.rd5"
+    },
+    "W125_N35": {
+      "id": "W125_N35",
+      "file": "W125_N35.rd5",
+      "region": "West Coast & Southwest",
+      "label": "Northern & Coastal CA \u00b7 SF Bay / Sacramento (35\u00b0N\u201340\u00b0N, 125\u00b0W\u2013120\u00b0W)",
+      "bounds": [
+        35,
+        -125,
+        40,
+        -120
+      ],
+      "v": 1,
+      "bytes": 56361453,
+      "sha256": "41d06951f24b2a578732f6aca99ce56025ca404fda3aeb87ad2941fd40c8d159",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W125_N35.rd5"
+    },
+    "W125_N40": {
+      "id": "W125_N40",
+      "file": "W125_N40.rd5",
+      "region": "West Coast & Southwest",
+      "label": "OR / Northern CA \u00b7 Crater Lake / Redwoods (40\u00b0N\u201345\u00b0N, 125\u00b0W\u2013120\u00b0W)",
+      "bounds": [
+        40,
+        -125,
+        45,
+        -120
+      ],
+      "v": 1,
+      "bytes": 38046393,
+      "sha256": "73bd10a6b27cf1276e1239c655474e968b1638df5c0908050d85678998e68925",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W125_N40.rd5"
+    },
+    "W125_N45": {
+      "id": "W125_N45",
+      "file": "W125_N45.rd5",
+      "region": "West Coast & Southwest",
+      "label": "Western WA / NW OR \u00b7 Seattle / Portland / Olympic (45\u00b0N\u201350\u00b0N, 125\u00b0W\u2013120\u00b0W)",
+      "bounds": [
+        45,
+        -125,
+        50,
+        -120
+      ],
+      "v": 1,
+      "bytes": 67682555,
+      "sha256": "b90a81ad4933030b9f861890c4db6d9a6cb8beca79a3deb7b392129c314e4c7b",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W125_N45.rd5"
+    },
+    "W135_N50": {
+      "id": "W135_N50",
+      "file": "W135_N50.rd5",
+      "region": "Alaska",
+      "label": "Southern Tongass / Prince of Wales South (50\u00b0N\u201355\u00b0N, 135\u00b0W\u2013130\u00b0W)",
+      "bounds": [
+        50,
+        -135,
+        55,
+        -130
+      ],
+      "v": 1,
+      "bytes": 312492,
+      "sha256": "fca4a15877c30f54c44f66943b4e0b252593f700e81e7b14add58669026379e8",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W135_N50.rd5"
+    },
+    "W135_N55": {
+      "id": "W135_N55",
+      "file": "W135_N55.rd5",
+      "region": "Alaska",
+      "label": "SE Alaska \u00b7 Juneau / Ketchikan / Sitka (55\u00b0N\u201360\u00b0N, 135\u00b0W\u2013130\u00b0W)",
+      "bounds": [
+        55,
+        -135,
+        60,
+        -130
+      ],
+      "v": 1,
+      "bytes": 1442969,
+      "sha256": "b322309b2db8ad492bcf333c2bdd1370910e63f532dcbaf4cd23b0475d7c5459",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W135_N55.rd5"
+    },
+    "W140_N55": {
+      "id": "W140_N55",
+      "file": "W140_N55.rd5",
+      "region": "Alaska",
+      "label": "Yakutat & Gulf Coast AK (55\u00b0N\u201360\u00b0N, 140\u00b0W\u2013135\u00b0W)",
+      "bounds": [
+        55,
+        -140,
+        60,
+        -135
+      ],
+      "v": 1,
+      "bytes": 366491,
+      "sha256": "41f9a896256e712ef30c92f459fb074f4c52ff0c0a3749dd07a4f9233296c410",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W140_N55.rd5"
+    },
+    "W140_N60": {
+      "id": "W140_N60",
+      "file": "W140_N60.rd5",
+      "region": "Alaska",
+      "label": "Wrangell-St. Elias East (60\u00b0N\u201365\u00b0N, 140\u00b0W\u2013135\u00b0W)",
+      "bounds": [
+        60,
+        -140,
+        65,
+        -135
+      ],
+      "v": 1,
+      "bytes": 994825,
+      "sha256": "7de28dcbf260858e041a6a670e97535639f6d88f8d7d118fe97d59221592c506",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W140_N60.rd5"
+    },
+    "W145_N55": {
+      "id": "W145_N55",
+      "file": "W145_N55.rd5",
+      "region": "Alaska",
+      "label": "Kayak Island / Gulf of Alaska (55\u00b0N\u201360\u00b0N, 145\u00b0W\u2013140\u00b0W)",
+      "bounds": [
+        55,
+        -145,
+        60,
+        -140
+      ],
+      "v": 1,
+      "bytes": 35390,
+      "sha256": "aa5978a9d05ddd85461cb3a9fa3a4a88d13fcba7e0298c6e313e3960fa1864b0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W145_N55.rd5"
+    },
+    "W145_N60": {
+      "id": "W145_N60",
+      "file": "W145_N60.rd5",
+      "region": "Alaska",
+      "label": "Valdez / Copper River / McCarthy (60\u00b0N\u201365\u00b0N, 145\u00b0W\u2013140\u00b0W)",
+      "bounds": [
+        60,
+        -145,
+        65,
+        -140
+      ],
+      "v": 1,
+      "bytes": 581484,
+      "sha256": "f75bafcc2b2ea019dddfe5a99057f7c5352172e2cb44722e7876da39c7b325eb",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W145_N60.rd5"
+    },
+    "W145_N65": {
+      "id": "W145_N65",
+      "file": "W145_N65.rd5",
+      "region": "Alaska",
+      "label": "Circle / Eagle / Arctic NWR (65\u00b0N\u201370\u00b0N, 145\u00b0W\u2013140\u00b0W)",
+      "bounds": [
+        65,
+        -145,
+        70,
+        -140
+      ],
+      "v": 1,
+      "bytes": 524167,
+      "sha256": "b39e0a4add9b8ca287f8ebfd117a17ea4a1050502be64293035f98fa77327f17",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W145_N65.rd5"
+    },
+    "W145_N70": {
+      "id": "W145_N70",
+      "file": "W145_N70.rd5",
+      "region": "Alaska",
+      "label": "Kaktovik / Arctic Coast East (70\u00b0N\u201375\u00b0N, 145\u00b0W\u2013140\u00b0W)",
+      "bounds": [
+        70,
+        -145,
+        75,
+        -140
+      ],
+      "v": 1,
+      "bytes": 13054,
+      "sha256": "276f68b156a9e7111ebb8b2ba41e3b8506ac9f7c187dcf977507d11a297b999f",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W145_N70.rd5"
+    },
+    "W150_N55": {
+      "id": "W150_N55",
+      "file": "W150_N55.rd5",
+      "region": "Alaska",
+      "label": "Kenai Fjords South / Middleton Island (55\u00b0N\u201360\u00b0N, 150\u00b0W\u2013145\u00b0W)",
+      "bounds": [
+        55,
+        -150,
+        60,
+        -145
+      ],
+      "v": 1,
+      "bytes": 24814,
+      "sha256": "cadcf72633280320916f6ad2097dd380036c4d46083e07d09d04d97cf8d73dc4",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W150_N55.rd5"
+    },
+    "W150_N60": {
+      "id": "W150_N60",
+      "file": "W150_N60.rd5",
+      "region": "Alaska",
+      "label": "Anchorage / Kenai / Denali (60\u00b0N\u201365\u00b0N, 150\u00b0W\u2013145\u00b0W)",
+      "bounds": [
+        60,
+        -150,
+        65,
+        -145
+      ],
+      "v": 1,
+      "bytes": 3322413,
+      "sha256": "d634f397e90211040fcbfefd169a08560cd936cf14f7391a9c3ad98b61d7af24",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W150_N60.rd5"
+    },
+    "W150_N65": {
+      "id": "W150_N65",
+      "file": "W150_N65.rd5",
+      "region": "Alaska",
+      "label": "Fairbanks / Dalton Hwy / Gates of the Arctic (65\u00b0N\u201370\u00b0N, 150\u00b0W\u2013145\u00b0W)",
+      "bounds": [
+        65,
+        -150,
+        70,
+        -145
+      ],
+      "v": 1,
+      "bytes": 859544,
+      "sha256": "ebe779a8f5050dac596c55bcbaa1ca889ef756dcb8d1c421207e19ceab4d8152",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W150_N65.rd5"
+    },
+    "W150_N70": {
+      "id": "W150_N70",
+      "file": "W150_N70.rd5",
+      "region": "Alaska",
+      "label": "Prudhoe Bay / Deadhorse (70\u00b0N\u201375\u00b0N, 150\u00b0W\u2013145\u00b0W)",
+      "bounds": [
+        70,
+        -150,
+        75,
+        -145
+      ],
+      "v": 1,
+      "bytes": 73568,
+      "sha256": "a412b872149ec432928991a1cc01814c3d021681f0a2eea93e861ba70f013ba5",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W150_N70.rd5"
+    },
+    "W155_N15": {
+      "id": "W155_N15",
+      "file": "W155_N15.rd5",
+      "region": "Hawaii",
+      "label": "Hawai\u02bbi Big Island East (15\u00b0N\u201320\u00b0N, 155\u00b0W\u2013150\u00b0W)",
+      "bounds": [
+        15,
+        -155,
+        20,
+        -150
+      ],
+      "v": 1,
+      "bytes": 51796,
+      "sha256": "dca4152b986e6a3d551d0e5a98d15158b2aa1c2a527588bbea6842da0726e374",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W155_N15.rd5"
+    },
+    "W155_N55": {
+      "id": "W155_N55",
+      "file": "W155_N55.rd5",
+      "region": "Alaska",
+      "label": "Kodiak Island / Lower Cook Inlet (55\u00b0N\u201360\u00b0N, 155\u00b0W\u2013150\u00b0W)",
+      "bounds": [
+        55,
+        -155,
+        60,
+        -150
+      ],
+      "v": 1,
+      "bytes": 567523,
+      "sha256": "1224f3b218f418cbd0dfee70b5993e9fdf9c46cd08536abc0fd8c01c22ac3ad1",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W155_N55.rd5"
+    },
+    "W155_N60": {
+      "id": "W155_N60",
+      "file": "W155_N60.rd5",
+      "region": "Alaska",
+      "label": "Lake Clark / Mat-Su West (60\u00b0N\u201365\u00b0N, 155\u00b0W\u2013150\u00b0W)",
+      "bounds": [
+        60,
+        -155,
+        65,
+        -150
+      ],
+      "v": 1,
+      "bytes": 944827,
+      "sha256": "abc9f21a154ad96e0ebc1acae69ddc7045303e71e9885b8ac44b75c6d731da9d",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W155_N60.rd5"
+    },
+    "W155_N65": {
+      "id": "W155_N65",
+      "file": "W155_N65.rd5",
+      "region": "Alaska",
+      "label": "Galena / Koyukuk (65\u00b0N\u201370\u00b0N, 155\u00b0W\u2013150\u00b0W)",
+      "bounds": [
+        65,
+        -155,
+        70,
+        -150
+      ],
+      "v": 1,
+      "bytes": 662762,
+      "sha256": "277ff9c81f7136c14eec5fd1b14ab3a858d4c6ae0a3f20ae21567ed6cb3f9c78",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W155_N65.rd5"
+    },
+    "W155_N70": {
+      "id": "W155_N70",
+      "file": "W155_N70.rd5",
+      "region": "Alaska",
+      "label": "Nuiqsut / Teshekpuk (70\u00b0N\u201375\u00b0N, 155\u00b0W\u2013150\u00b0W)",
+      "bounds": [
+        70,
+        -155,
+        75,
+        -150
+      ],
+      "v": 1,
+      "bytes": 76645,
+      "sha256": "6c99138357ef25a23ae67584674c18bce8d6458289510113151623cb327bb15e",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W155_N70.rd5"
+    },
+    "W160_N15": {
+      "id": "W160_N15",
+      "file": "W160_N15.rd5",
+      "region": "Hawaii",
+      "label": "Hawai\u02bbi Big Island (15\u00b0N\u201320\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        15,
+        -160,
+        20,
+        -155
+      ],
+      "v": 1,
+      "bytes": 716486,
+      "sha256": "d5c0f8fa644e4f65400c3a2e5cb3dde6ea84835f971c2d78e70658aaa22142b5",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N15.rd5"
+    },
+    "W160_N20": {
+      "id": "W160_N20",
+      "file": "W160_N20.rd5",
+      "region": "Hawaii",
+      "label": "O\u02bbahu / Maui / Kaua\u02bbi / Moloka\u02bbi / L\u0101na\u02bbi (20\u00b0N\u201325\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        20,
+        -160,
+        25,
+        -155
+      ],
+      "v": 1,
+      "bytes": 2702915,
+      "sha256": "c64b803c90d96950e94c6ef7c56f7e1b49af97ba0e7e739e87a0d381019e0c60",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N20.rd5"
+    },
+    "W160_N55": {
+      "id": "W160_N55",
+      "file": "W160_N55.rd5",
+      "region": "Alaska",
+      "label": "Alaska Peninsula East (55\u00b0N\u201360\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        55,
+        -160,
+        60,
+        -155
+      ],
+      "v": 1,
+      "bytes": 521535,
+      "sha256": "d09b54678ce982b31d3335959dc478e4bdaebaa8e5ce62fc7b5b1f3235aee371",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N55.rd5"
+    },
+    "W160_N60": {
+      "id": "W160_N60",
+      "file": "W160_N60.rd5",
+      "region": "Alaska",
+      "label": "Bristol Bay / Dillingham / Iliamna (60\u00b0N\u201365\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        60,
+        -160,
+        65,
+        -155
+      ],
+      "v": 1,
+      "bytes": 688032,
+      "sha256": "ff3a35d22fec972a93d027890537b1f5c148a9e085e396597e6de3888544a6f0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N60.rd5"
+    },
+    "W160_N65": {
+      "id": "W160_N65",
+      "file": "W160_N65.rd5",
+      "region": "Alaska",
+      "label": "Kobuk Valley / Selawik (65\u00b0N\u201370\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        65,
+        -160,
+        70,
+        -155
+      ],
+      "v": 1,
+      "bytes": 565179,
+      "sha256": "2e89f2a5792ee99c2cf099ea5a09873c30bccefa8fc0241a6789796c43ba0582",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N65.rd5"
+    },
+    "W160_N70": {
+      "id": "W160_N70",
+      "file": "W160_N70.rd5",
+      "region": "Alaska",
+      "label": "Utqia\u0121vik / Wainwright (70\u00b0N\u201375\u00b0N, 160\u00b0W\u2013155\u00b0W)",
+      "bounds": [
+        70,
+        -160,
+        75,
+        -155
+      ],
+      "v": 1,
+      "bytes": 117020,
+      "sha256": "2d6655b14ff58191ec022723fc85c6f8f3faf0b2c74b0f24a9774ff40a7be4ee",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W160_N70.rd5"
+    },
+    "W165_N20": {
+      "id": "W165_N20",
+      "file": "W165_N20.rd5",
+      "region": "Hawaii",
+      "label": "Ni\u02bbihau & Western Hawaii (20\u00b0N\u201325\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        20,
+        -165,
+        25,
+        -160
+      ],
+      "v": 1,
+      "bytes": 22105,
+      "sha256": "1450a9641df6cb450d2d369109dfa77a005fd1df44808e7a9c2fe25a8dea900c",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N20.rd5"
+    },
+    "W165_N50": {
+      "id": "W165_N50",
+      "file": "W165_N50.rd5",
+      "region": "Alaska",
+      "label": "Unimak / Akutan Aleutians (50\u00b0N\u201355\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        50,
+        -165,
+        55,
+        -160
+      ],
+      "v": 1,
+      "bytes": 39332,
+      "sha256": "12d26cc0dfe76eb0c11690b51066c2b01fc6841f956bd93915a2f35ba1f4c0ad",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N50.rd5"
+    },
+    "W165_N55": {
+      "id": "W165_N55",
+      "file": "W165_N55.rd5",
+      "region": "Alaska",
+      "label": "Alaska Peninsula West / Cold Bay (55\u00b0N\u201360\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        55,
+        -165,
+        60,
+        -160
+      ],
+      "v": 1,
+      "bytes": 483460,
+      "sha256": "16df7d0179e1fba0d00d52f23cef839e31fca182cf3ebdb3759724026b9dd8c5",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N55.rd5"
+    },
+    "W165_N60": {
+      "id": "W165_N60",
+      "file": "W165_N60.rd5",
+      "region": "Alaska",
+      "label": "Bethel / Yukon-Kuskokwim Delta (60\u00b0N\u201365\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        60,
+        -165,
+        65,
+        -160
+      ],
+      "v": 1,
+      "bytes": 2193313,
+      "sha256": "aea44b22df076895b05b4f0ffb0245f74ff3a7ae84a9381cc0ded468b65c6864",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N60.rd5"
+    },
+    "W165_N65": {
+      "id": "W165_N65",
+      "file": "W165_N65.rd5",
+      "region": "Alaska",
+      "label": "Nome / Kotzebue / Seward Peninsula (65\u00b0N\u201370\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        65,
+        -165,
+        70,
+        -160
+      ],
+      "v": 1,
+      "bytes": 471742,
+      "sha256": "79e4853e55028fc873af86cb0d56a03b90796dc31563fd29c44490abe016e230",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N65.rd5"
+    },
+    "W165_N70": {
+      "id": "W165_N70",
+      "file": "W165_N70.rd5",
+      "region": "Alaska",
+      "label": "Point Lay / Chukchi Coast (70\u00b0N\u201375\u00b0N, 165\u00b0W\u2013160\u00b0W)",
+      "bounds": [
+        70,
+        -165,
+        75,
+        -160
+      ],
+      "v": 1,
+      "bytes": 21241,
+      "sha256": "b7d40bd0db30d380f44d662e1257d77077ee86e1b50a8bbd7de925589b98a7d6",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W165_N70.rd5"
+    },
+    "W170_N50": {
+      "id": "W170_N50",
+      "file": "W170_N50.rd5",
+      "region": "Alaska",
+      "label": "Unalaska / Dutch Harbor (50\u00b0N\u201355\u00b0N, 170\u00b0W\u2013165\u00b0W)",
+      "bounds": [
+        50,
+        -170,
+        55,
+        -165
+      ],
+      "v": 1,
+      "bytes": 92902,
+      "sha256": "add6b822af56832530ddbe235c63320bfe1533ba584dbdce6246c4f963056756",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W170_N50.rd5"
+    },
+    "W170_N55": {
+      "id": "W170_N55",
+      "file": "W170_N55.rd5",
+      "region": "Alaska",
+      "label": "Pribilof / Eastern Bering (55\u00b0N\u201360\u00b0N, 170\u00b0W\u2013165\u00b0W)",
+      "bounds": [
+        55,
+        -170,
+        60,
+        -165
+      ],
+      "v": 1,
+      "bytes": 22443,
+      "sha256": "ae1f82dc8ea378cfdb97ca0ce2d047424d34c3df7f4ab6ff59c18edaa11af043",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W170_N55.rd5"
+    },
+    "W170_N60": {
+      "id": "W170_N60",
+      "file": "W170_N60.rd5",
+      "region": "Alaska",
+      "label": "Hooper Bay / Nunivak / St. Lawrence (60\u00b0N\u201365\u00b0N, 170\u00b0W\u2013165\u00b0W)",
+      "bounds": [
+        60,
+        -170,
+        65,
+        -165
+      ],
+      "v": 1,
+      "bytes": 182166,
+      "sha256": "85a6e54892c7e1c5afaad79b1e46cfce2953b39345d4a4b9fb86728b18e55277",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W170_N60.rd5"
+    },
+    "W170_N65": {
+      "id": "W170_N65",
+      "file": "W170_N65.rd5",
+      "region": "Alaska",
+      "label": "Wales / Bering Strait / Gambell (65\u00b0N\u201370\u00b0N, 170\u00b0W\u2013165\u00b0W)",
+      "bounds": [
+        65,
+        -170,
+        70,
+        -165
+      ],
+      "v": 1,
+      "bytes": 169504,
+      "sha256": "fc0d25d276f505c5781c9bb223da60884267155c8294dfe0cb12ad77185b926a",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W170_N65.rd5"
+    },
+    "W175_N50": {
+      "id": "W175_N50",
+      "file": "W175_N50.rd5",
+      "region": "Alaska",
+      "label": "Atka / Central Aleutians (50\u00b0N\u201355\u00b0N, 175\u00b0W\u2013170\u00b0W)",
+      "bounds": [
+        50,
+        -175,
+        55,
+        -170
+      ],
+      "v": 1,
+      "bytes": 12451,
+      "sha256": "020d45764f7467bc93447a910666cf7f3bab1fe498faaef1e518107cd74feec7",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W175_N50.rd5"
+    },
+    "W175_N55": {
+      "id": "W175_N55",
+      "file": "W175_N55.rd5",
+      "region": "Alaska",
+      "label": "Pribilof / Central Bering (55\u00b0N\u201360\u00b0N, 175\u00b0W\u2013170\u00b0W)",
+      "bounds": [
+        55,
+        -175,
+        60,
+        -170
+      ],
+      "v": 1,
+      "bytes": 15544,
+      "sha256": "0c8059c875dc353df21695d728201d10a3dcb8007d4e0b14cdc02c30ea2eb8ec",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W175_N55.rd5"
+    },
+    "W180_N50": {
+      "id": "W180_N50",
+      "file": "W180_N50.rd5",
+      "region": "Alaska",
+      "label": "Adak / Andreanof Islands (50\u00b0N\u201355\u00b0N, 180\u00b0W\u2013175\u00b0W)",
+      "bounds": [
+        50,
+        -180,
+        55,
+        -175
+      ],
+      "v": 1,
+      "bytes": 45884,
+      "sha256": "6df236793f01da71d7d07c0b8bf825db0c050b6b751a23b26700f0e7fa335c49",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W180_N50.rd5"
+    },
+    "W65_N15": {
+      "id": "W65_N15",
+      "file": "W65_N15.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "US Virgin Islands & Eastern PR (15\u00b0N\u201320\u00b0N, 65\u00b0W\u201360\u00b0W)",
+      "bounds": [
+        15,
+        -65,
+        20,
+        -60
+      ],
+      "v": 1,
+      "bytes": 3143401,
+      "sha256": "cd1e8c4018bd09a3db04da64415550b2b955936eeaea01d9acedb75c664f9235",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W65_N15.rd5"
+    },
+    "W70_N15": {
+      "id": "W70_N15",
+      "file": "W70_N15.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Puerto Rico (15\u00b0N\u201320\u00b0N, 70\u00b0W\u201365\u00b0W)",
+      "bounds": [
+        15,
+        -70,
+        20,
+        -65
+      ],
+      "v": 1,
+      "bytes": 8123679,
+      "sha256": "e4095b75826fd664e9ba82407f0501d7debae8bf9039ca24578f09ae3c7f7e8b",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W70_N15.rd5"
+    },
+    "W70_N40": {
+      "id": "W70_N40",
+      "file": "W70_N40.rd5",
+      "region": "Northeast",
+      "label": "Downeast ME / Cape Cod & Islands (40\u00b0N\u201345\u00b0N, 70\u00b0W\u201365\u00b0W)",
+      "bounds": [
+        40,
+        -70,
+        45,
+        -65
+      ],
+      "v": 1,
+      "bytes": 5313702,
+      "sha256": "7f1516f30cf20ae3fae3649473e88e96674bb2337a7826b23d74f46fe29e908c",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W70_N40.rd5"
+    },
+    "W70_N45": {
+      "id": "W70_N45",
+      "file": "W70_N45.rd5",
+      "region": "Northeast",
+      "label": "Northern & Downeast ME (45\u00b0N\u201350\u00b0N, 70\u00b0W\u201365\u00b0W)",
+      "bounds": [
+        45,
+        -70,
+        50,
+        -65
+      ],
+      "v": 1,
+      "bytes": 12414044,
+      "sha256": "a1e1c7c9760317d90eaeb1566a9ef15083ae0272a1b39f8d651e8c5fca85fa99",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W70_N45.rd5"
+    },
+    "W75_N35": {
+      "id": "W75_N35",
+      "file": "W75_N35.rd5",
+      "region": "Northeast",
+      "label": "Southern NJ / Delaware Bay / Coastal VA-NC (35\u00b0N\u201340\u00b0N, 75\u00b0W\u201370\u00b0W)",
+      "bounds": [
+        35,
+        -75,
+        40,
+        -70
+      ],
+      "v": 1,
+      "bytes": 3631993,
+      "sha256": "d84799f74a43b2b1651a8bff24945e7bda46d89906482b6a8918aa1502025f94",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W75_N35.rd5"
+    },
+    "W75_N40": {
+      "id": "W75_N40",
+      "file": "W75_N40.rd5",
+      "region": "Northeast",
+      "label": "NY / NJ / CT / RI / MA / VT / NH / ME (40\u00b0N\u201345\u00b0N, 75\u00b0W\u201370\u00b0W)",
+      "bounds": [
+        40,
+        -75,
+        45,
+        -70
+      ],
+      "v": 1,
+      "bytes": 120521053,
+      "sha256": "a83b3a3d5b25720c0e6522e5ea5a193b74f83cd97358cf8452b4ac16f0b9ed67",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W75_N40.rd5"
+    },
+    "W75_N45": {
+      "id": "W75_N45",
+      "file": "W75_N45.rd5",
+      "region": "Northeast",
+      "label": "Northern NY / VT / NH / ME border (45\u00b0N\u201350\u00b0N, 75\u00b0W\u201370\u00b0W)",
+      "bounds": [
+        45,
+        -75,
+        50,
+        -70
+      ],
+      "v": 1,
+      "bytes": 30158415,
+      "sha256": "b15b0b75c8493e273ffd57a600312abddd6ba59ad741ea5907b4929e1a923a9d",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W75_N45.rd5"
+    },
+    "W80_N30": {
+      "id": "W80_N30",
+      "file": "W80_N30.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Southeast Coast \u00b7 SC / NC (30\u00b0N\u201335\u00b0N, 80\u00b0W\u201375\u00b0W)",
+      "bounds": [
+        30,
+        -80,
+        35,
+        -75
+      ],
+      "v": 1,
+      "bytes": 8666145,
+      "sha256": "f355c4295410a953a7663a895073b57572ae17128712c14c382fc46ab2a14cc0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W80_N30.rd5"
+    },
+    "W80_N35": {
+      "id": "W80_N35",
+      "file": "W80_N35.rd5",
+      "region": "Northeast",
+      "label": "NC / VA / MD / DC / DE / PA / WV (35\u00b0N\u201340\u00b0N, 80\u00b0W\u201375\u00b0W)",
+      "bounds": [
+        35,
+        -80,
+        40,
+        -75
+      ],
+      "v": 1,
+      "bytes": 115746707,
+      "sha256": "8336a7e6275cf9c8dbd99128b0395e0a1b7fbf1892d5e298a7dd6dba9c5a3db0",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W80_N35.rd5"
+    },
+    "W80_N40": {
+      "id": "W80_N40",
+      "file": "W80_N40.rd5",
+      "region": "Northeast",
+      "label": "PA / NY / OH / WV / MD (40\u00b0N\u201345\u00b0N, 80\u00b0W\u201375\u00b0W)",
+      "bounds": [
+        40,
+        -80,
+        45,
+        -75
+      ],
+      "v": 1,
+      "bytes": 77769188,
+      "sha256": "c57ff72a7206d674a38aeaa4477bb580945c506701b93a159a3f5562323e70f1",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W80_N40.rd5"
+    },
+    "W85_N20": {
+      "id": "W85_N20",
+      "file": "W85_N20.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Florida Keys / Key West (20\u00b0N\u201325\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        20,
+        -85,
+        25,
+        -80
+      ],
+      "v": 1,
+      "bytes": 3633536,
+      "sha256": "fd9bcefbff73ae062dfaaf21b7cd646719975293379cbf5065d6b45bd275b1b4",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N20.rd5"
+    },
+    "W85_N25": {
+      "id": "W85_N25",
+      "file": "W85_N25.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Florida Peninsula (25\u00b0N\u201330\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        25,
+        -85,
+        30,
+        -80
+      ],
+      "v": 1,
+      "bytes": 53500587,
+      "sha256": "93704039002375489696c081afd34984db505c4776b19be2842a2dbc4cf16566",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N25.rd5"
+    },
+    "W85_N30": {
+      "id": "W85_N30",
+      "file": "W85_N30.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Southeast US \u00b7 GA / FL / SC / AL (30\u00b0N\u201335\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        30,
+        -85,
+        35,
+        -80
+      ],
+      "v": 1,
+      "bytes": 70187278,
+      "sha256": "bb4fc44bf21320adb76c766efbe10cc12ea48d4a068b164a29ee4032edcc0599",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N30.rd5"
+    },
+    "W85_N35": {
+      "id": "W85_N35",
+      "file": "W85_N35.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Appalachians & Ohio Valley \u00b7 NC / TN / KY / VA / WV / OH (35\u00b0N\u201340\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        35,
+        -85,
+        40,
+        -80
+      ],
+      "v": 1,
+      "bytes": 101860566,
+      "sha256": "3c396ba092bb425173231b521cad6836341051e0b57e1cd989387cfddf1517b9",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N35.rd5"
+    },
+    "W85_N40": {
+      "id": "W85_N40",
+      "file": "W85_N40.rd5",
+      "region": "Midwest",
+      "label": "OH / MI / IN / WV (40\u00b0N\u201345\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        40,
+        -85,
+        45,
+        -80
+      ],
+      "v": 1,
+      "bytes": 76137059,
+      "sha256": "9bd9aa69c553dac38bda37674effec4a027fcaaa46554b8d217b70de3cbe7190",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N40.rd5"
+    },
+    "W85_N45": {
+      "id": "W85_N45",
+      "file": "W85_N45.rd5",
+      "region": "Midwest",
+      "label": "Eastern Upper Peninsula MI / Mackinac (45\u00b0N\u201350\u00b0N, 85\u00b0W\u201380\u00b0W)",
+      "bounds": [
+        45,
+        -85,
+        50,
+        -80
+      ],
+      "v": 1,
+      "bytes": 8932627,
+      "sha256": "671508f1f2b657e3fbe6c0c98a39937183dac708b643d0e965cb0d3955f0c7a3",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W85_N45.rd5"
+    },
+    "W90_N25": {
+      "id": "W90_N25",
+      "file": "W90_N25.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "Coastal LA / Mississippi Delta (25\u00b0N\u201330\u00b0N, 90\u00b0W\u201385\u00b0W)",
+      "bounds": [
+        25,
+        -90,
+        30,
+        -85
+      ],
+      "v": 1,
+      "bytes": 368556,
+      "sha256": "966a184053f2e5f01f360ac88a108ae545ba3c0df0bd132408fc89212b2c4af8",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W90_N25.rd5"
+    },
+    "W90_N30": {
+      "id": "W90_N30",
+      "file": "W90_N30.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "MS / AL / LA / AR (30\u00b0N\u201335\u00b0N, 90\u00b0W\u201385\u00b0W)",
+      "bounds": [
+        30,
+        -90,
+        35,
+        -85
+      ],
+      "v": 1,
+      "bytes": 42096952,
+      "sha256": "f1de94b3e8a0a75d92c38bb0a7fbe93bfc6be88613a78e9175ff54c35f9d2c43",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W90_N30.rd5"
+    },
+    "W90_N35": {
+      "id": "W90_N35",
+      "file": "W90_N35.rd5",
+      "region": "Southeast & Caribbean",
+      "label": "TN / KY / IN / IL / MO / AR / MS (35\u00b0N\u201340\u00b0N, 90\u00b0W\u201385\u00b0W)",
+      "bounds": [
+        35,
+        -90,
+        40,
+        -85
+      ],
+      "v": 1,
+      "bytes": 62248040,
+      "sha256": "1b7ab338c5cc687d8f2edbd2b56db6330d02b6712b38e94dc15cb494e591d348",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W90_N35.rd5"
+    },
+    "W90_N40": {
+      "id": "W90_N40",
+      "file": "W90_N40.rd5",
+      "region": "Midwest",
+      "label": "MI / IN / IL / WI (40\u00b0N\u201345\u00b0N, 90\u00b0W\u201385\u00b0W)",
+      "bounds": [
+        40,
+        -90,
+        45,
+        -85
+      ],
+      "v": 1,
+      "bytes": 80246348,
+      "sha256": "9a0fa1c74f20667dc2cbc9ad78338c1509d07215d07f0e620b34224f4e75ec8f",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W90_N40.rd5"
+    },
+    "W90_N45": {
+      "id": "W90_N45",
+      "file": "W90_N45.rd5",
+      "region": "Midwest",
+      "label": "Upper Peninsula MI / Northern WI (45\u00b0N\u201350\u00b0N, 90\u00b0W\u201385\u00b0W)",
+      "bounds": [
+        45,
+        -90,
+        50,
+        -85
+      ],
+      "v": 1,
+      "bytes": 11083574,
+      "sha256": "a20f861eb73056ee7b5b2e4100f8e13f21d002150adf9f35da3d467df20f043d",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W90_N45.rd5"
+    },
+    "W95_N25": {
+      "id": "W95_N25",
+      "file": "W95_N25.rd5",
+      "region": "South Central",
+      "label": "TX Coast / Houston / Corpus Christi (25\u00b0N\u201330\u00b0N, 95\u00b0W\u201390\u00b0W)",
+      "bounds": [
+        25,
+        -95,
+        30,
+        -90
+      ],
+      "v": 1,
+      "bytes": 3094698,
+      "sha256": "11824c03793b2c970616d092af88515fa84783e7d1090c701a26fd1174d03a92",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W95_N25.rd5"
+    },
+    "W95_N30": {
+      "id": "W95_N30",
+      "file": "W95_N30.rd5",
+      "region": "South Central",
+      "label": "LA / TX / AR / OK (30\u00b0N\u201335\u00b0N, 95\u00b0W\u201390\u00b0W)",
+      "bounds": [
+        30,
+        -95,
+        35,
+        -90
+      ],
+      "v": 1,
+      "bytes": 34053048,
+      "sha256": "4b903b2a2aec6fec2343893aaf5fb993904f9b3b6c8928073602ae2e3b27d4dd",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W95_N30.rd5"
+    },
+    "W95_N35": {
+      "id": "W95_N35",
+      "file": "W95_N35.rd5",
+      "region": "Midwest",
+      "label": "AR / MO / KS / OK / IL (35\u00b0N\u201340\u00b0N, 95\u00b0W\u201390\u00b0W)",
+      "bounds": [
+        35,
+        -95,
+        40,
+        -90
+      ],
+      "v": 1,
+      "bytes": 57324223,
+      "sha256": "f877871680ce848658818834ea99b787d216a5512d3cfc023d3b0826a7d89139",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W95_N35.rd5"
+    },
+    "W95_N40": {
+      "id": "W95_N40",
+      "file": "W95_N40.rd5",
+      "region": "Midwest",
+      "label": "IL / WI / IA / MN / MO (40\u00b0N\u201345\u00b0N, 95\u00b0W\u201390\u00b0W)",
+      "bounds": [
+        40,
+        -95,
+        45,
+        -90
+      ],
+      "v": 1,
+      "bytes": 39888072,
+      "sha256": "b700ea68253a024104d16b40435d28d9c65bac395b014663bf65045b4e02babf",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W95_N40.rd5"
+    },
+    "W95_N45": {
+      "id": "W95_N45",
+      "file": "W95_N45.rd5",
+      "region": "Midwest",
+      "label": "Northern MN / NW WI / Boundary Waters (45\u00b0N\u201350\u00b0N, 95\u00b0W\u201390\u00b0W)",
+      "bounds": [
+        45,
+        -95,
+        50,
+        -90
+      ],
+      "v": 1,
+      "bytes": 20842785,
+      "sha256": "7b87153dc6d5dbbf4fb9a5d3016f81b7e4a37103a42fca5cf88acc2aca8579bb",
+      "url": "https://github.com/A-TeamApps/steadfast-routing-data/releases/download/rd5-2026-12/W95_N45.rd5"
+    }
+  }
+}

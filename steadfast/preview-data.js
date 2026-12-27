@@ -1,4 +1,4 @@
-/* Auto-generated v1.19.1 preview subset for a-teamapps.github.io/steadfast (no signup, zero tracking). */
+/* Auto-generated v1.19.2 preview subset for a-teamapps.github.io/steadfast (no signup, zero tracking). */
 "use strict";
 window.FC = window.FC || {};
 
